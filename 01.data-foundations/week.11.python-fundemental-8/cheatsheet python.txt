@@ -1,0 +1,8 @@
+[Python for Data Science Cheatsheet]: Cheatsheet đầy đủ dành cho các Data Scientist đến từ DataCamp 🔥🔥🔥
+Đây là Cheatsheet vô cùng nổi tiếng về Python for Data Science đến từ DataCamp - nền tảng học online phổ biến nhất dành riêng cho Data Science. 9 trang của cheatsheet này sẽ tổng quát 9 chủ đề/thư viện/framework sau:
+Python basics
+Jupyter Notebook
+Numpy: Thư viện chuyên về các thao tác với dữ liệu đa chiều
+See more
+
+https://www.facebook.com/share/p/19EcWYujxB/
