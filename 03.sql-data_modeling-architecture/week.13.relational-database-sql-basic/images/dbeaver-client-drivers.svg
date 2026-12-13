@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="title desc">
+  <title id="title">DBeaver là client kết nối nhiều hệ quản trị qua JDBC driver</title>
+  <desc id="desc">DBeaver chứa SQL Editor và các JDBC driver phù hợp. PostgreSQL JDBC driver kết nối PostgreSQL, MySQL JDBC driver kết nối MySQL và SQL Server JDBC driver kết nối SQL Server. Khóa học chỉ dùng nhánh PostgreSQL.</desc>
+  <defs>
+    <marker id="active-arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto-start-reverse"><path d="M0 0 L7 3 L0 6 Z" fill="#0284c7"/></marker>
+    <marker id="muted-arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto-start-reverse"><path d="M0 0 L7 3 L0 6 Z" fill="#94a3b8"/></marker>
+    <style>
+      .title { font: 700 21px Arial, sans-serif; fill: #0f172a; }
+      .label { font: 700 18px Arial, sans-serif; fill: #0f172a; }
+      .text { font: 15px Arial, sans-serif; fill: #334155; }
+      .small { font: 13px Arial, sans-serif; fill: #475569; }
+      .muted { font: 15px Arial, sans-serif; fill: #64748b; }
+    </style>
+  </defs>
+  <rect width="960" height="410" rx="18" fill="#f8fafc"/>
+  <text x="480" y="34" text-anchor="middle" class="title">Một client, nhiều hệ quản trị cơ sở dữ liệu</text>
+  <rect x="30" y="65" width="510" height="280" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="285" y="96" text-anchor="middle" class="label">DBeaver — Database client</text>
+  <rect x="50" y="150" width="175" height="120" rx="10" fill="#fff" stroke="#7dd3fc"/>
+  <text x="137" y="183" text-anchor="middle" class="label">SQL Editor</text>
+  <text x="137" y="212" text-anchor="middle" class="text">Viết câu lệnh SQL</text>
+  <text x="137" y="239" text-anchor="middle" class="text">Xem kết quả</text>
+
+  <path d="M225 181 H252 V145 H280" fill="none" stroke="#0284c7" stroke-width="2"/>
+  <path d="M225 210 H280 M252 210 V285 H280" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="280" y="121" width="235" height="48" rx="9" fill="#fff" stroke="#0284c7"/>
+  <text x="397" y="150" text-anchor="middle" class="text">PostgreSQL JDBC driver</text>
+  <rect x="280" y="191" width="235" height="48" rx="9" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="397" y="220" text-anchor="middle" class="muted">MySQL JDBC driver</text>
+  <rect x="280" y="261" width="235" height="48" rx="9" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="397" y="290" text-anchor="middle" class="muted">SQL Server JDBC driver</text>
+  <text x="285" y="330" text-anchor="middle" class="small">Driver là cầu nối, chạy bên trong DBeaver</text>
+
+  <text x="785" y="96" text-anchor="middle" class="label">Hệ quản trị phía sau</text>
+  <line x1="550" y1="145" x2="674" y2="145" stroke="#0284c7" stroke-width="2" marker-start="url(#active-arrow)" marker-end="url(#active-arrow)"/>
+  <line x1="550" y1="215" x2="674" y2="215" stroke="#94a3b8" stroke-width="1.5" marker-start="url(#muted-arrow)" marker-end="url(#muted-arrow)"/>
+  <line x1="550" y1="285" x2="674" y2="285" stroke="#94a3b8" stroke-width="1.5" marker-start="url(#muted-arrow)" marker-end="url(#muted-arrow)"/>
+  <rect x="685" y="121" width="215" height="48" rx="9" fill="#ede9fe" stroke="#7c3aed"/>
+  <text x="792" y="150" text-anchor="middle" class="label">PostgreSQL</text>
+  <rect x="685" y="191" width="215" height="48" rx="9" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="792" y="220" text-anchor="middle" class="muted">MySQL</text>
+  <rect x="685" y="261" width="215" height="48" rx="9" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="792" y="290" text-anchor="middle" class="muted">SQL Server</text>
+  <text x="480" y="378" text-anchor="middle" class="text">Khóa học chỉ dùng PostgreSQL; các nhánh màu nhạt là ví dụ, không cần cài thêm.</text>
+</svg>

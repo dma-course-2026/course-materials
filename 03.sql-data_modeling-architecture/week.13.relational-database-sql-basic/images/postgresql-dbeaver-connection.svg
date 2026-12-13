@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">DBeaver kết nối PostgreSQL trên máy cá nhân</title>
+  <desc id="desc">Người học viết SQL trong DBeaver. PostgreSQL JDBC driver chạy bên trong DBeaver, kết nối qua localhost:5432 đến PostgreSQL và nhận kết quả truy vấn. Driver được DBeaver tải lần đầu khi tạo kết nối.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#475569"/>
+    </marker>
+    <style>
+      .title { font: 700 22px Arial, sans-serif; fill: #0f172a; }
+      .label { font: 700 18px Arial, sans-serif; fill: #0f172a; }
+      .text { font: 15px Arial, sans-serif; fill: #334155; }
+      .code { font: 14px Consolas, monospace; fill: #0f172a; }
+    </style>
+  </defs>
+
+  <rect width="960" height="360" rx="18" fill="#f8fafc"/>
+  <text x="480" y="38" text-anchor="middle" class="title">Môi trường SQL chạy trên máy cá nhân</text>
+
+  <rect x="25" y="85" width="440" height="205" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="245" y="120" text-anchor="middle" class="label">DBeaver Community</text>
+  <rect x="42" y="145" width="155" height="92" rx="8" fill="#ffffff" stroke="#7dd3fc"/>
+  <text x="55" y="172" class="code">SELECT *</text>
+  <text x="55" y="195" class="code">FROM orders</text>
+  <text x="55" y="218" class="code">LIMIT 10;</text>
+  <line x1="205" y1="178" x2="238" y2="178" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="238" y1="210" x2="205" y2="210" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="258" y="168" width="174" height="48" rx="10" fill="#f0f9ff" stroke="#7dd3fc"/>
+  <text x="345" y="188" text-anchor="middle" class="text">PostgreSQL</text>
+  <text x="345" y="206" text-anchor="middle" class="text">JDBC driver</text>
+  <text x="245" y="267" text-anchor="middle" class="text">DBeaver tải driver lần đầu khi tạo kết nối</text>
+
+  <line x1="475" y1="170" x2="640" y2="170" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="558" y="145" text-anchor="middle" class="label">localhost:5432</text>
+  <text x="558" y="200" text-anchor="middle" class="text">Gửi SQL</text>
+  <line x1="640" y1="230" x2="475" y2="230" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="558" y="258" text-anchor="middle" class="text">Nhận kết quả</text>
+
+  <rect x="655" y="85" width="250" height="205" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="780" y="120" text-anchor="middle" class="label">PostgreSQL</text>
+  <ellipse cx="780" cy="158" rx="72" ry="20" fill="#ffffff" stroke="#a78bfa"/>
+  <rect x="708" y="158" width="144" height="60" fill="#ffffff" stroke="#a78bfa"/>
+  <ellipse cx="780" cy="218" rx="72" ry="20" fill="#ffffff" stroke="#a78bfa"/>
+  <path d="M708 158v60 M852 158v60" stroke="#a78bfa" fill="none"/>
+  <text x="780" y="194" text-anchor="middle" class="text">dma_course</text>
+  <text x="780" y="267" text-anchor="middle" class="text">Lưu trữ và xử lý dữ liệu</text>
+
+  <text x="480" y="330" text-anchor="middle" class="text">Không cần đưa database lên Internet</text>
+</svg>
