@@ -178,13 +178,16 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 **Nội dung bài học**
 
-- Tìm hiểu table, primary key, foreign key và relationship trong relational database.
-- Đọc schema và viết các query SELECT, WHERE, GROUP BY.
+- Phân loại dữ liệu, giới thiệu RDBMS và SQL; phân biệt server, database, schema và table.
+- Tạo và thay đổi bảng bằng DDL; chọn kiểu dữ liệu, khóa chính và ràng buộc cơ bản.
+- Thực hiện CRUD trên một bảng; truy vấn với SELECT, WHERE, ORDER BY, LIMIT và IS NULL.
+- Stretch: tìm hiểu truy vấn tổng hợp trên một bảng bằng COUNT, SUM và GROUP BY.
 
 **Kết quả cần đạt sau buổi học**
 
-- Nhận diện được key và relationship giữa các bảng trong schema mẫu.
-- Viết được query để truy xuất, lọc và tổng hợp dữ liệu theo yêu cầu.
+- Kết nối PostgreSQL bằng DBeaver và xác định đúng database, user, schema.
+- Tự tạo một bảng có kiểu dữ liệu và ràng buộc phù hợp.
+- Thêm, đọc, sửa, xóa dữ liệu đúng phạm vi; kiểm tra kết quả và giải thích lỗi ràng buộc.
 
 ### Tuần 14 — JOIN, grain và chuẩn hóa dữ liệu
 

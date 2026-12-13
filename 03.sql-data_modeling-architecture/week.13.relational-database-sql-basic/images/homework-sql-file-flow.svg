@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="840" viewBox="0 0 900 840" role="img" aria-labelledby="title desc">
+  <title id="title">Luồng thực hành qua 01-setup.sql và 02-practice.sql</title>
+  <desc id="desc">File 01-setup.sql kiểm tra kết nối, tạo bảng 9 cột và thêm 8 sản phẩm mẫu. File 02-practice.sql bắt đầu bằng Q1 đến Q6 chỉ đọc trên 8 dòng ban đầu, sau đó M1 đến M3 sửa và xóa để còn 7 dòng. Phần thay đổi cột không đổi số dòng; kiểm tra cuối có 7 dòng và 9 cột ban đầu. Mũi tên chỉ thứ tự chạy, không quay lại đầu trên dữ liệu đã thay đổi.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/>
+    </marker>
+    <style>
+      .title { font: 700 23px Arial, sans-serif; fill: #0f172a; }
+      .file { font: 700 21px Consolas, monospace; fill: #0f172a; }
+      .heading { font: 700 18px Arial, sans-serif; fill: #0f172a; }
+      .body { font: 16px Arial, sans-serif; fill: #334155; }
+      .small { font: 14px Arial, sans-serif; fill: #475569; }
+      .badge { font: 700 19px Arial, sans-serif; fill: #0f172a; }
+      .arrow { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="900" height="840" rx="18" fill="#f8fafc"/>
+  <text x="450" y="38" text-anchor="middle" class="title">Hai file SQL — một luồng dữ liệu</text>
+  <text x="450" y="65" text-anchor="middle" class="body">Đọc theo mũi tên; không chạy sửa/xóa trước Q1–Q6.</text>
+
+  <rect x="28" y="88" width="844" height="215" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="48" y="121" class="file">01-setup.sql</text>
+  <text x="852" y="120" text-anchor="end" class="small">CORE B + C · Chuẩn bị dữ liệu</text>
+
+  <rect x="48" y="144" width="244" height="72" rx="10" fill="#fff" stroke="#bfdbfe"/>
+  <text x="170" y="173" text-anchor="middle" class="heading">Kiểm tra kết nối</text>
+  <text x="170" y="198" text-anchor="middle" class="small">Database dma_course, user dma</text>
+  <path d="M298 180 H322" class="arrow"/>
+
+  <rect x="328" y="144" width="244" height="72" rx="10" fill="#fff" stroke="#bfdbfe"/>
+  <text x="450" y="173" text-anchor="middle" class="heading">Tạo bảng</text>
+  <text x="450" y="198" text-anchor="middle" class="body">9 cột, chưa có dòng</text>
+  <path d="M578 180 H602" class="arrow"/>
+
+  <rect x="608" y="144" width="244" height="72" rx="10" fill="#fff" stroke="#bfdbfe"/>
+  <text x="730" y="173" text-anchor="middle" class="heading">Thêm dữ liệu mẫu</text>
+  <text x="730" y="198" text-anchor="middle" class="body">Đúng 8 sản phẩm Core C</text>
+  <path d="M730 219 V235 H450 V245" class="arrow"/>
+
+  <rect x="303" y="250" width="294" height="36" rx="18" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="450" y="274" text-anchor="middle" class="badge">8 dòng mẫu · chưa sửa/xóa</text>
+  <path d="M450 290 V324" class="arrow"/>
+
+  <rect x="28" y="332" width="844" height="418" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="48" y="366" class="file">02-practice.sql</text>
+  <text x="852" y="365" text-anchor="end" class="small">CORE D → E → F · Chạy đúng thứ tự</text>
+
+  <rect x="48" y="391" width="594" height="82" rx="10" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="68" y="421" class="heading">1. Q1–Q6 — Chỉ đọc dữ liệu ban đầu</text>
+  <text x="68" y="449" class="body">SELECT để trả lời câu hỏi; không sửa/xóa dữ liệu.</text>
+  <rect x="666" y="401" width="186" height="39" rx="19" fill="#ccfbf1"/>
+  <text x="759" y="427" text-anchor="middle" class="badge">Vẫn 8 dòng</text>
+  <text x="759" y="461" text-anchor="middle" class="small">Giữ nguyên dữ liệu mẫu</text>
+  <path d="M345 478 V507" class="arrow"/>
+
+  <rect x="48" y="515" width="594" height="82" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="68" y="545" class="heading">2. M1–M3 — Sửa và xóa đúng phạm vi</text>
+  <text x="68" y="573" class="body">Mỗi thao tác: xem trước → sửa/xóa → kiểm tra sau.</text>
+  <rect x="666" y="525" width="186" height="39" rx="19" fill="#fef3c7"/>
+  <text x="759" y="551" text-anchor="middle" class="badge">Còn 7 dòng</text>
+  <text x="759" y="585" text-anchor="middle" class="small">M3 xóa đúng 1 sản phẩm</text>
+  <path d="M345 602 V631" class="arrow"/>
+
+  <rect x="48" y="639" width="594" height="82" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="68" y="669" class="heading">3. Thay đổi cột → Kiểm tra cuối</text>
+  <text x="68" y="697" class="body">Thêm → đổi tên → xóa cột phụ; không đổi số dòng.</text>
+  <rect x="666" y="649" width="186" height="39" rx="19" fill="#ede9fe"/>
+  <text x="759" y="675" text-anchor="middle" class="badge">7 dòng · 9 cột</text>
+  <text x="759" y="709" text-anchor="middle" class="small">Trở lại 9 cột ban đầu</text>
+
+  <text x="450" y="785" text-anchor="middle" class="body">Lưu minh chứng Core trước khi làm tiếp phần tùy chọn.</text>
+  <text x="450" y="813" text-anchor="middle" class="small">T1–T4: chạy riêng sau luồng chính, trong 03-constraint-tests.sql; dự kiến báo lỗi.</text>
+</svg>

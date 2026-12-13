@@ -27,7 +27,12 @@ Bốn nhu cầu cơ bản xuất hiện là:
 
 Các nhu cầu này xuất hiện dù bạn quản lý bằng sổ, Excel hay ứng dụng. Với dữ liệu trong PostgreSQL, chúng ta dùng các câu SQL để thực hiện; nhóm thao tác dữ liệu được giới thiệu trong bài gọi là **DML — Data Manipulation Language**. Cấu trúc bảng đã tạo bằng DDL vẫn được giữ nguyên khi thêm, sửa hoặc xóa dòng.
 
+</details>
+
 ## 2. Từ bốn nhu cầu quản lý dữ liệu đến CRUD và SQL
+
+<details>
+<summary>Mở phần giải thích — CRUD và các lệnh SQL tương ứng</summary>
 
 Bốn thao tác vừa nêu được gọi chung là **CRUD**, viết tắt của **Create — Read — Update — Delete**. CRUD là cách gọi các thao tác cơ bản, không phải một ngôn ngữ hay một câu lệnh SQL.
 
@@ -69,7 +74,7 @@ Không cần nhớ hết bảng này ngay; mỗi thành phần sẽ được gi�
 
 #### Hình dung tác động của các thành phần bổ sung
 
-Bốn hình dưới dùng **dữ liệu mẫu ban đầu, trước UPDATE/DELETE**, để minh họa độc lập; chưa cần chạy SQL ở đây. Các thao tác CRUD đã có hình phía trên nên không vẽ lại.
+Bốn hình dưới dùng **dữ liệu mẫu ban đầu, trước UPDATE/DELETE**, để minh họa độc lập; chưa cần chạy SQL ở đây.
 
 **WHERE — lọc dòng phù hợp:** trong `SELECT`, chỉ những dòng đáp ứng điều kiện xuất hiện trong kết quả; các dòng khác không bị xóa khỏi bảng.
 
@@ -381,7 +386,7 @@ Kết quả gồm mã **1, 3, 5**. Dùng `IS NULL` / `IS NOT NULL`, không dùng
 3. Viết query tìm sản phẩm đã có ghi chú, không thay đổi dữ liệu.
 4. Giải thích `WHERE` trong `SELECT` khác với `WHERE` trong `UPDATE`/`DELETE` ở kết quả tác động thế nào.
 
-**Sản phẩm:** file `.sql` gồm demo và các query tự viết, kèm ảnh kiểm tra đã che thông tin riêng. Đạt khi trạng thái cuối đúng bảng mẫu, query đáp ứng điều kiện và không sửa/xóa ngoài phạm vi yêu cầu. Nộp theo quy định hiện hành nếu được yêu cầu; không đặt deadline riêng trong bài.
+**Sản phẩm:** file `.sql` gồm demo và các query tự viết, kèm ảnh kiểm tra đã che thông tin riêng. Đạt khi trạng thái cuối đúng bảng mẫu, query đáp ứng điều kiện và không sửa/xóa ngoài phạm vi yêu cầu. Nộp theo quy định hiện hành nếu được yêu cầu.
 
 ### Stretch — Tùy chọn, vẫn chỉ một bảng
 

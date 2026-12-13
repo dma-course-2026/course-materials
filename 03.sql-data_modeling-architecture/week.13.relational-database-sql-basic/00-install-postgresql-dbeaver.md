@@ -32,7 +32,9 @@ Chuẩn bị máy có quyền cài phần mềm và Internet để tải bộ c�
 | Khái niệm | Hiểu đơn giản | Ví dụ |
 |---|---|---|
 | **Server** | Chương trình PostgreSQL đang chạy, có thể quản lý nhiều database | Server trên máy bạn tại `localhost:5432` |
-| **Database** | Nơi chứa các bảng dữ liệu của một bài toán | `dma_course` |
+| **Database** | Cơ sở dữ liệu riêng trên server; bên trong có các schema | `dma_course` |
+| **Schema** | Không gian tên để tổ chức bảng và các đối tượng trong một database | `public` trong `dma_course` |
+| **Table** | Bảng lưu dữ liệu theo dòng và cột, thuộc một schema | `public.setup_check_students` ở mục 7 |
 | **User** | Tài khoản đăng nhập và được cấp quyền thao tác | `dma` là user học tập |
 | **Connection** | Cấu hình DBeaver dùng để kết nối tới database bằng một user | Connection tên `DMA Course - local` |
 
@@ -41,6 +43,31 @@ Chuẩn bị máy có quyền cài phần mềm và Internet để tải bộ c�
 > DBeaver kết nối tới **server** `localhost:5432`, mở **database** `dma_course`, đăng nhập bằng **user** `dma`.
 
 Tên connection do bạn tự đặt. Xóa connection hoặc đóng DBeaver **không xóa dữ liệu**; dữ liệu vẫn do PostgreSQL lưu trữ. User PostgreSQL cũng không mặc nhiên là tài khoản Windows/macOS/Linux.
+
+### PostgreSQL server → database → schema → table
+
+![Một PostgreSQL server quản lý nhiều database; database chứa schema, schema chứa bảng](./images/postgresql-server-databases.svg)
+
+Đọc mô hình từ ngoài vào trong:
+
+1. **PostgreSQL** là phần mềm hệ quản trị. Khi được khởi động, **server PostgreSQL** tiếp nhận kết nối và quản lý các database; ở máy học tập là `localhost:5432`.
+2. **Database** là một cơ sở dữ liệu cụ thể trên server. `postgres` và `dma_course` là hai database khác nhau, không phải hai server. Một kết nối làm việc với một database tại một thời điểm.
+3. **Schema** là lớp tổ chức **bên trong một database**, có thể hình dung như ngăn chứa để nhóm bảng. Một database có thể có nhiều schema; `public` là schema có sẵn trong database thông thường mới tạo. Bài này dùng `public`, chưa cần tạo schema khác.
+4. **Table** là nơi lưu các dòng và cột dữ liệu, thuộc một schema. Mục 7 sẽ tạo bảng `setup_check_students` trong schema `public` của database `dma_course`.
+
+Ví dụ đọc tên bảng:
+
+```text
+public.setup_check_students
+────── ────────────────────
+schema tên bảng
+```
+
+Tên `public.setup_check_students` có nghĩa là **bảng `setup_check_students` trong schema `public` của database đang kết nối**. Tên database không nằm trong tên hai phần này: trước khi chạy SQL, vẫn phải kiểm tra connection đang mở đúng `dma_course`.
+
+Trong DBeaver, khi đã tạo database và bảng, tìm theo cây thường có dạng **connection → database → Schemas → public → Tables → setup_check_students**. Tùy phiên bản/cấu hình, cấp database có thể không hiện riêng; việc tạo bảng và kiểm tra cây sẽ thực hiện ở mục 7, chưa cần thao tác lúc này.
+
+**Tránh nhầm:** schema ở đây là không gian tên, không phải bảng hay sơ đồ ERD. Tên `public` cũng **không có nghĩa là dữ liệu được công khai lên Internet**; quyền truy cập vẫn do PostgreSQL quản lý.
 
 ## 2. Cài và khởi động PostgreSQL
 
@@ -197,9 +224,7 @@ Giữ phiên để làm mục 5. Không cần đặt mật khẩu cho tài kho�
 
 **Hiểu hai đối tượng sắp tạo:**
 
-![Một PostgreSQL server chứa nhiều database, mỗi database có các bảng riêng](./images/postgresql-server-databases.svg)
-
-- **Database:** cơ sở dữ liệu cụ thể chứa các bảng. PostgreSQL là **hệ quản trị**, không phải tên của một database duy nhất; một server PostgreSQL có thể quản lý nhiều database riêng, như `postgres`, `dma_course` và `sales`. Bước này tạo database `dma_course`, không cài thêm một server.
+- **Database:** cơ sở dữ liệu cụ thể trên server, bên trong tổ chức bảng qua schema như mô hình ở mục 1. Bước này tạo database `dma_course` với schema `public` có sẵn, không cài thêm một server.
 - **Role:** đối tượng dùng để quản lý quyền trong PostgreSQL. Role có `LOGIN` là tài khoản đăng nhập, thường gọi là **user**. Ở đây tạo role `dma` có `LOGIN` để học viên kết nối bằng DBeaver.
 
 Chạy SQL trong cửa sổ vừa mở ở mục 4: **SQL Editor** trên Windows hoặc **psql** trên macOS/Ubuntu, không nhập SQL trực tiếp vào Terminal thông thường.
@@ -270,10 +295,12 @@ Kết quả có một dòng: `database_name` là `dma_course`, `user_name` là `
 
 Đây là dữ liệu giả lập: mỗi dòng là một học viên, mã `student_id` không trùng. Chưa cần ghi nhớ cú pháp tạo bảng; mục tiêu là xác nhận môi trường hoạt động. `student_name` bắt buộc có giá trị, còn `group_id` có thể để trống.
 
+Các câu bên dưới dùng tên đầy đủ `public.setup_check_students` để chỉ rõ schema `public`. Nếu chỉ viết tên bảng, PostgreSQL tìm schema theo cấu hình của phiên; ở bước đầu nên ghi rõ schema để tránh nhầm.
+
 Chạy lần lượt từng câu:
 
 ```sql
-CREATE TABLE setup_check_students (
+CREATE TABLE public.setup_check_students (
     student_id INTEGER PRIMARY KEY,
     student_name VARCHAR(100) NOT NULL,
     group_id INTEGER
@@ -281,7 +308,7 @@ CREATE TABLE setup_check_students (
 ```
 
 ```sql
-INSERT INTO setup_check_students (student_id, student_name, group_id)
+INSERT INTO public.setup_check_students (student_id, student_name, group_id)
 VALUES
     (1, 'Nguyen Van A', 1),
     (2, 'Tran Thi B', 2);
@@ -289,7 +316,7 @@ VALUES
 
 ```sql
 SELECT student_id, student_name, group_id
-FROM setup_check_students
+FROM public.setup_check_students
 ORDER BY student_id;
 ```
 
@@ -300,10 +327,12 @@ Kết quả mong đợi:
 | 1 | Nguyen Van A | 1 |
 | 2 | Tran Thi B | 2 |
 
-Sau khi kiểm tra, chỉ xóa bảng thử bằng câu sau:
+Trong cây **Database Navigator** của DBeaver, mở schema **public → Tables**, nhấp chuột phải **Tables → Refresh** nếu cần. Bạn sẽ thấy bảng `setup_check_students`; đây là bảng thuộc schema `public`, không phải một database mới.
+
+Sau khi kiểm tra, chỉ xóa bảng thử bằng câu sau. Lệnh này không xóa schema `public`, database `dma_course` hoặc server PostgreSQL:
 
 ```sql
-DROP TABLE setup_check_students;
+DROP TABLE public.setup_check_students;
 ```
 
 ## 8. Checklist hoàn thành
@@ -314,15 +343,16 @@ DROP TABLE setup_check_students;
 - [ ] Tạo được user `dma` và database `dma_course`.
 - [ ] Connection `DMA Course - local` kết nối thành công.
 - [ ] Query kiểm tra trả đúng database/user.
+- [ ] Phân biệt được server, database, schema và table; tìm được bảng thử trong `dma_course → public → Tables` trước khi xóa.
 - [ ] Đọc được hai dòng dữ liệu thử và đã xóa bảng thử.
 
-**Minh chứng tự kiểm tra:** ảnh query database/user/phiên bản và ảnh kết quả hai dòng; không để lộ mật khẩu hoặc thông tin riêng. Nếu cần nộp, làm theo quy định nộp bài hiện hành; tài liệu không đặt deadline riêng.
+**Minh chứng tự kiểm tra:** ảnh query database/user/phiên bản và ảnh kết quả hai dòng; không để lộ mật khẩu hoặc thông tin riêng. Nếu cần nộp, làm theo quy định nộp bài hiện hành.
 
 ### Stretch — Tùy chọn
 
 Đóng rồi mở lại DBeaver, kết nối `DMA Course - local` và chạy lại query kiểm tra database/user. Giải thích dữ liệu được lưu bởi thành phần nào trong mô hình.
 
-## Tra cứu khi cần — Không bắt buộc trình bày tuần tự
+## Tra cứu khi cần
 
 ### Windows: bật/tắt server, locale và vị trí dữ liệu
 
@@ -368,10 +398,10 @@ Không cần **Add File** hoặc tự tìm `.jar`. Nếu mạng/proxy chặn t�
 | `relation ... already exists` / trùng khóa chính | Có thể đã chạy lại tạo bảng/thêm dữ liệu. Kiểm tra bằng `SELECT`; chỉ dọn bảng thử nếu cần làm lại. |
 | `permission denied for schema public` | Kiểm tra đúng database `dma_course`, user `dma` và database đã được tạo với `OWNER dma`. Không cấp superuser để chữa lỗi. |
 
-Các thông báo này được giữ nguyên để đối chiếu lỗi; chưa cần học các khái niệm quản trị bên trong ở buổi cài đặt.
+Đối chiếu thông báo lỗi bạn gặp với bảng trên để chọn cách xử lý.
 
 ### Khi cần hỗ trợ
 
 Gửi hệ điều hành/phiên bản/kiến trúc máy (Linux ghi rõ distro), port, bước gặp lỗi và nguyên thông báo lỗi. Ảnh chụp phải che mật khẩu và thông tin riêng.
 
-> Vị trí nút/menu có thể thay đổi theo phiên bản. Chưa chạy thử toàn bộ hướng dẫn trên cả ba hệ điều hành trong workspace này; cần kiểm tra trên máy mẫu trước buổi học.
+> Vị trí nút/menu có thể thay đổi theo phiên bản.

@@ -64,7 +64,7 @@ Cửa hàng cần lưu sản phẩm với mã riêng, tên, đơn giá, tồn kh
 
 Demo bên dưới chỉ dùng `INTEGER`, `VARCHAR`, `NUMERIC`, `DATE` và `BOOLEAN`; các kiểu còn lại để nhận diện, chưa cần thực hành hết.
 
-**Đọc thêm, chưa bắt buộc:** [UUID](https://www.postgresql.org/docs/current/datatype-uuid.html), [JSON/JSONB](https://www.postgresql.org/docs/current/datatype-json.html), [Array](https://www.postgresql.org/docs/current/arrays.html). Toàn bộ danh sách ở [PostgreSQL — Data types](https://www.postgresql.org/docs/current/datatype.html).
+**Tra cứu kiểu dữ liệu:** [PostgreSQL — Data types](https://www.postgresql.org/docs/current/datatype.html).
 
 ### Đặt quy tắc cho dữ liệu
 
@@ -78,7 +78,7 @@ Demo bên dưới chỉ dùng `INTEGER`, `VARCHAR`, `NUMERIC`, `DATE` và `BOOLE
 
 `DEFAULT` không phải điều kiện kiểm tra dữ liệu. `NOT NULL` cũng không cấm chuỗi rỗng `''`; ví dụ này chưa kiểm tra tên chỉ chứa khoảng trắng. Cột mã sản phẩm sẽ có cả `UNIQUE` và `NOT NULL` để vừa không trùng, vừa bắt buộc có mã.
 
-Một bảng có một khóa chính; khóa đó có thể gồm một hoặc nhiều cột. Demo chỉ dùng khóa chính một cột. Khóa ngoại để liên kết bảng sẽ được thực hành sau, không cần JOIN trong bài DDL này.
+Một bảng có tối đa một ràng buộc `PRIMARY KEY`; khóa chính có thể gồm một hoặc nhiều cột. PostgreSQL cho phép tạo bảng không có khóa chính, nhưng nên xác định khóa chính phù hợp cho bảng. Demo chỉ dùng khóa chính một cột. Khóa ngoại để liên kết bảng sẽ được thực hành sau, không cần JOIN trong bài DDL này.
 
 ## 3. Demo bước 1 — Tạo bảng sản phẩm
 
@@ -226,7 +226,7 @@ Refresh phần Columns trong DBeaver để thấy bảng trở lại 7 cột ban
 
 ## 6. Demo bước 4 — Xóa bảng thực hành
 
-Chỉ chạy sau khi hoàn thành demo và lưu các câu SQL cần giữ:
+Nếu làm phần **Stretch ở mục 7**, hoàn thành phần đó trước khi xóa bảng. Chỉ chạy câu dưới sau khi hoàn thành thực hành và lưu các câu SQL cần giữ:
 
 ```sql
 DROP TABLE public.ddl_products;
@@ -248,7 +248,7 @@ Refresh cây dữ liệu: bảng không còn trong danh sách.
 2. Giải thích vì sao chọn `INTEGER` cho tồn kho và `NUMERIC` cho giá tiền.
 3. Phân biệt `DROP COLUMN`, `DROP TABLE` và `DELETE`.
 
-**Sản phẩm:** file `.sql` lưu các câu của demo, ghi rõ câu kiểm tra giá âm **cố ý gây lỗi**. Đạt khi tạo đúng 7 cột, có 3 dòng hợp lệ, dữ liệu sai bị từ chối, cột thêm/đổi tên/xóa đúng và chỉ dọn bảng thực hành. Nộp theo quy định hiện hành nếu được yêu cầu; tài liệu không đặt deadline riêng.
+**Sản phẩm:** file `.sql` lưu các câu của demo, ghi rõ câu kiểm tra giá âm **cố ý gây lỗi**. Đạt khi tạo đúng 7 cột, có 3 dòng hợp lệ, dữ liệu sai bị từ chối, cột thêm/đổi tên/xóa đúng và chỉ dọn bảng thực hành. Nộp theo quy định hiện hành nếu được yêu cầu.
 
 ### Stretch — Tùy chọn, làm trước bước xóa bảng
 

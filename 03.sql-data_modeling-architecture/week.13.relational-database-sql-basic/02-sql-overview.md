@@ -3,7 +3,7 @@
 ## Mục tiêu
 
 - Giải thích SQL là gì và được dùng để làm gì.
-- Nhận diện các nhóm lệnh và sáu lệnh thường gặp.
+- Nhận diện các nhóm lệnh và bảy lệnh thường gặp.
 - Đọc được các thành phần cơ bản trong một câu SQL.
 - Mô tả đường đi từ câu SQL tới kết quả, chưa cần hiểu cơ chế xử lý bên trong.
 
@@ -50,11 +50,12 @@
 
 **Bài nhập môn tập trung DDL và DML.** DCL và TCL chỉ cần nhận diện, chưa thực hành phân quyền hoặc giao dịch.
 
-### Sáu lệnh thường gặp
+### Bảy lệnh thường gặp
 
 | Lệnh      | Hiểu ngắn gọn                | Ví dụ nhu cầu                            |
 | ---------- | ------------------------------- | ------------------------------------------- |
 | `CREATE` | Tạo đối tượng              | Tạo bảng sản phẩm                       |
+| `ALTER` | Thay đổi cấu trúc đối tượng | Thêm, đổi tên hoặc xóa cột trong bảng |
 | `INSERT` | Thêm dòng                     | Thêm sản phẩm mới                       |
 | `SELECT` | Đọc/truy vấn                 | Tìm sản phẩm có giá từ 100.000 đồng |
 | `UPDATE` | Sửa giá trị trong các dòng | Đổi giá một sản phẩm                  |
