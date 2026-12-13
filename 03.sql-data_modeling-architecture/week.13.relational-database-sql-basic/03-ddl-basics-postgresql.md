@@ -20,15 +20,21 @@
 
 ![Vòng đời bảng thực hành: CREATE TABLE, ALTER TABLE và DROP TABLE](./images/ddl-table-lifecycle.svg)
 
-| Nhu cầu                               | Lệnh            |
-| -------------------------------------- | ---------------- |
-| Tạo bảng với các cột và quy tắc | `CREATE TABLE` |
-| Thay đổi cấu trúc bảng đã có   | `ALTER TABLE`  |
-| Xóa cả bảng cùng dữ liệu         | `DROP TABLE`   |
-
 `INSERT`, `UPDATE`, `DELETE` thao tác các dòng dữ liệu, không phải DDL. Trong demo chỉ dùng một ít `INSERT`/`SELECT` để kiểm tra bảng vừa tạo.
 
 </details>
+
+### Bản đồ các lệnh sẽ dùng
+
+| Nhu cầu | Lệnh DDL | Phần thực hành |
+|---|---|---|
+| Tạo bảng với các cột và quy tắc | `CREATE TABLE` | Mục 3 |
+| Thêm cột vào bảng đã có | `ALTER TABLE … ADD COLUMN` | Mục 5 |
+| Đổi tên cột | `ALTER TABLE … RENAME COLUMN` | Mục 5 |
+| Xóa cột cùng dữ liệu của cột | `ALTER TABLE … DROP COLUMN` | Mục 5 |
+| Xóa cả bảng cùng dữ liệu | `DROP TABLE` | Mục 6 |
+
+`ALTER TABLE` là lệnh thay đổi bảng; `ADD COLUMN`, `RENAME COLUMN`, `DROP COLUMN` chỉ định thao tác cụ thể. Dấu `…` đại diện phần tên bảng và chi tiết sẽ điền trong ví dụ, không gõ nguyên dấu này vào SQL. Cú pháp đầy đủ và link tài liệu nằm ở cheat sheet mục 8.
 
 ## 2. Từ yêu cầu nghiệp vụ đến kiểu dữ liệu và ràng buộc
 
