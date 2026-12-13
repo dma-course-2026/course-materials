@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+  <title id="title">Một PostgreSQL server quản lý nhiều database</title>
+  <desc id="desc">Server tại localhost:5432 chứa các database postgres, dma_course và sales. Database dma_course chứa hai bảng minh họa students và orders. Các bảng này chỉ là ví dụ, chưa được tạo trong bước cài đặt.</desc>
+  <defs>
+    <style>
+      .title { font: 700 22px Arial, sans-serif; fill: #0f172a; }
+      .heading { font: 700 19px Arial, sans-serif; fill: #0f172a; }
+      .text { font: 15px Arial, sans-serif; fill: #475569; }
+      .code { font: 700 18px Consolas, monospace; fill: #0f172a; }
+      .small { font: 14px Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+  <rect width="900" height="460" rx="18" fill="#f8fafc"/>
+  <text x="450" y="36" text-anchor="middle" class="title">Một server, nhiều database</text>
+
+  <rect x="28" y="60" width="844" height="340" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+  <text x="55" y="95" class="heading">PostgreSQL server</text>
+  <text x="55" y="122" class="text">localhost:5432 — chạy trên máy cá nhân</text>
+
+  <rect x="52" y="150" width="220" height="220" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="162" y="186" text-anchor="middle" class="code">postgres</text>
+  <text x="162" y="214" text-anchor="middle" class="text">Database mặc định</text>
+  <text x="162" y="245" text-anchor="middle" class="small">Tên database là postgres,</text>
+  <text x="162" y="266" text-anchor="middle" class="small">không phải toàn bộ server.</text>
+
+  <rect x="292" y="150" width="316" height="220" rx="12" fill="#fff" stroke="#0284c7" stroke-width="2"/>
+  <text x="450" y="186" text-anchor="middle" class="code">dma_course</text>
+  <text x="450" y="214" text-anchor="middle" class="text">Database học tập</text>
+  <rect x="315" y="238" width="270" height="45" rx="8" fill="#e0f2fe" stroke="#bae6fd"/>
+  <text x="450" y="266" text-anchor="middle" class="text">Bảng students</text>
+  <rect x="315" y="296" width="270" height="45" rx="8" fill="#e0f2fe" stroke="#bae6fd"/>
+  <text x="450" y="324" text-anchor="middle" class="text">Bảng orders</text>
+
+  <rect x="628" y="150" width="220" height="220" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="738" y="186" text-anchor="middle" class="code">sales</text>
+  <text x="738" y="214" text-anchor="middle" class="text">Database khác</text>
+  <text x="738" y="245" text-anchor="middle" class="small">Dữ liệu cho một bài toán</text>
+  <text x="738" y="266" text-anchor="middle" class="small">riêng, ví dụ bán hàng.</text>
+
+  <text x="450" y="427" text-anchor="middle" class="small">Sơ đồ minh họa: sales và các bảng students, orders chưa được tạo trong hướng dẫn cài đặt.</text>
+</svg>
