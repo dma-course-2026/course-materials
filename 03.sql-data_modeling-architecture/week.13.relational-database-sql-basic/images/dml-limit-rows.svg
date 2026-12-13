@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
+<title id="title">LIMIT giới hạn số dòng kết quả sau khi sắp xếp</title>
+<desc id="desc">Năm sản phẩm đã sắp xếp giá giảm dần là Túi, Áo, Mũ, Sổ, Bút. Thêm LIMIT 3 chỉ trả ba dòng Túi, Áo, Mũ; không xóa Sổ hoặc Bút khỏi bảng.</desc>
+<defs><style>.title{font:700 23px Arial,sans-serif;fill:#0f172a}.head{font:700 17px Arial,sans-serif;fill:#0f172a}.text{font:16px Arial,sans-serif;fill:#334155}.small{font:14px Arial,sans-serif;fill:#475569}.code{font:15px Consolas,monospace;fill:#334155}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#64748b"/></marker></defs>
+<rect width="1000" height="380" rx="18" fill="#f8fafc"/>
+<text x="500" y="35" text-anchor="middle" class="title">LIMIT — lấy tối đa số dòng cần xem</text>
+<text x="204" y="74" text-anchor="middle" class="head">Đã ORDER BY giá giảm dần</text><text x="796" y="74" text-anchor="middle" class="head">Kết quả: 3 dòng đầu</text>
+<rect x="24" y="94" width="360" height="198" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<path d="M25 127H383V225H25Z" fill="#ecfdf5"/>
+<path d="M24 126H384M24 159H384M24 192H384M24 225H384M24 258H384" stroke="#e2e8f0"/>
+<text x="48" y="116" class="head">Sản phẩm</text><text x="266" y="116" class="head">Giá</text>
+<text x="48" y="148" class="text">Túi</text><text x="266" y="148" class="text">150000</text>
+<text x="48" y="181" class="text">Áo</text><text x="266" y="181" class="text">100000</text>
+<text x="48" y="214" class="text">Mũ</text><text x="266" y="214" class="text">80000</text>
+<text x="48" y="247" class="text">Sổ</text><text x="266" y="247" class="text">30000</text>
+<text x="48" y="280" class="text">Bút</text><text x="266" y="280" class="text">10000</text>
+<text x="500" y="170" text-anchor="middle" class="head">LIMIT 3</text>
+<line x1="402" y1="210" x2="595" y2="210" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="500" y="239" text-anchor="middle" class="small">Chỉ lấy 3 dòng đầu</text>
+<rect x="616" y="94" width="360" height="132" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+<path d="M616 126H976M616 159H976M616 192H976" stroke="#a7f3d0"/>
+<text x="640" y="116" class="head">Sản phẩm</text><text x="858" y="116" class="head">Giá</text>
+<text x="640" y="148" class="text">Túi</text><text x="858" y="148" class="text">150000</text>
+<text x="640" y="181" class="text">Áo</text><text x="858" y="181" class="text">100000</text>
+<text x="640" y="214" class="text">Mũ</text><text x="858" y="214" class="text">80000</text>
+<text x="796" y="272" text-anchor="middle" class="small">Sổ và Bút vẫn có trong bảng nguồn</text>
+<text x="500" y="331" text-anchor="middle" class="text">Muốn “3 sản phẩm giá cao nhất” cần ORDER BY trước LIMIT, không chỉ LIMIT.</text>
+<text x="500" y="360" text-anchor="middle" class="small">Dùng dữ liệu mẫu ban đầu. Nếu chỉ có 2 dòng phù hợp, LIMIT 3 cũng chỉ trả 2 dòng.</text>
+</svg>

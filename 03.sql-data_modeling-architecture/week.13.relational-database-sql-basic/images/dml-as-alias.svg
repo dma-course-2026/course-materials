@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
+<title id="title">AS đặt tên hiển thị cho cột kết quả</title>
+<desc id="desc">Cột product_name của bảng chứa Áo, Túi, Bút, Sổ, Mũ. SELECT product_name AS ten_san_pham trả cùng các giá trị với nhãn cột ten_san_pham. Tên cột gốc trong bảng không thay đổi.</desc>
+<defs><style>.title{font:700 23px Arial,sans-serif;fill:#0f172a}.head{font:700 17px Arial,sans-serif;fill:#0f172a}.text{font:16px Arial,sans-serif;fill:#334155}.small{font:14px Arial,sans-serif;fill:#475569}.code{font:15px Consolas,monospace;fill:#334155}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#64748b"/></marker></defs>
+<rect width="1000" height="380" rx="18" fill="#f8fafc"/>
+<text x="500" y="35" text-anchor="middle" class="title">AS — đổi nhãn cột trong kết quả, không đổi bảng</text>
+<text x="204" y="74" text-anchor="middle" class="head">Cột trong bảng nguồn</text><text x="796" y="74" text-anchor="middle" class="head">Cột trong kết quả truy vấn</text>
+<rect x="24" y="94" width="360" height="198" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<path d="M24 126H384M24 159H384M24 192H384M24 225H384M24 258H384" stroke="#e2e8f0"/>
+<text x="204" y="116" text-anchor="middle" class="code">product_name</text>
+<text x="204" y="148" text-anchor="middle" class="text">Áo</text><text x="204" y="181" text-anchor="middle" class="text">Túi</text><text x="204" y="214" text-anchor="middle" class="text">Bút</text><text x="204" y="247" text-anchor="middle" class="text">Sổ</text><text x="204" y="280" text-anchor="middle" class="text">Mũ</text>
+<text x="500" y="155" text-anchor="middle" class="head">product_name</text><text x="500" y="182" text-anchor="middle" class="code">AS ten_san_pham</text>
+<line x1="402" y1="210" x2="595" y2="210" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="500" y="239" text-anchor="middle" class="small">Giữ nguyên các giá trị</text>
+<rect x="616" y="94" width="360" height="198" rx="8" fill="#fff" stroke="#c4b5fd"/>
+<path d="M624 95H968Q975 95 975 102V126H617V102Q617 95 624 95Z" fill="#ede9fe"/>
+<path d="M616 126H976M616 159H976M616 192H976M616 225H976M616 258H976" stroke="#e2e8f0"/>
+<text x="796" y="116" text-anchor="middle" class="code">ten_san_pham</text>
+<text x="796" y="148" text-anchor="middle" class="text">Áo</text><text x="796" y="181" text-anchor="middle" class="text">Túi</text><text x="796" y="214" text-anchor="middle" class="text">Bút</text><text x="796" y="247" text-anchor="middle" class="text">Sổ</text><text x="796" y="280" text-anchor="middle" class="text">Mũ</text>
+<text x="500" y="331" text-anchor="middle" class="text">Tên thật vẫn là product_name; AS cũng có thể đặt tên cho cột tính toán.</text>
+<text x="500" y="360" text-anchor="middle" class="small">Dùng dữ liệu mẫu ban đầu; thứ tự dòng chỉ minh họa, AS không tự sắp xếp kết quả.</text>
+</svg>

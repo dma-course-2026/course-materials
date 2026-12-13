@@ -1,4 +1,4 @@
-# LỘ TRÌNH CHI TIẾT DATA - BI - ML - AI — 56 TUẦN
+# LỘ TRÌNH CHI TIẾT DATA - BI - ML - AI — 57 TUẦN
 
 
 ## Tổng quan
@@ -160,9 +160,21 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Phát hiện và khắc phục được các lỗi chính trong notebook hoặc bảng KPI.
 - Giải thích được workflow và lập danh sách cải thiện dashboard trước chặng SQL.
 
+### Tuần 12 — Python fundamental: củng cố và thực hành
+
+**Nội dung bài học**
+
+- Củng cố cú pháp Python, collection, function, exception và cách tổ chức chương trình.
+- Thực hành các bài tập tổng hợp, đọc lỗi và kiểm tra kết quả chạy.
+
+**Kết quả cần đạt sau buổi học**
+
+- Vận dụng được các kiến thức Python nền tảng để giải quyết bài toán tổng hợp.
+- Đọc, chạy và chỉnh sửa được chương trình Python trước khi chuyển sang chặng SQL.
+
 ## SQL, Data Modeling & Architecture
 
-### Tuần 12 — CSDL quan hệ và SQL cơ bản
+### Tuần 13 — CSDL quan hệ và SQL cơ bản
 
 **Nội dung bài học**
 
@@ -174,7 +186,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Nhận diện được key và relationship giữa các bảng trong schema mẫu.
 - Viết được query để truy xuất, lọc và tổng hợp dữ liệu theo yêu cầu.
 
-### Tuần 13 — JOIN, grain và chuẩn hóa dữ liệu
+### Tuần 14 — JOIN, grain và chuẩn hóa dữ liệu
 
 **Nội dung bài học**
 
@@ -186,7 +198,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - JOIN các bảng đúng grain và kiểm tra được duplicate sau khi kết hợp.
 - Nhận diện vấn đề chuẩn hóa và đề xuất cách tách bảng cho case mẫu.
 
-### Tuần 14 — SQL phân tích và mô hình logic
+### Tuần 15 — SQL phân tích và mô hình logic
 
 **Nội dung bài học**
 
@@ -198,7 +210,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Viết được query phân tích có sử dụng window function cho case mẫu.
 - Phác thảo được logical model và giải thích các relationship theo business requirement.
 
-### Tuần 15 — Data modeling: conceptual, logical, physical & dimensional
+### Tuần 16 — Data modeling: conceptual, logical, physical & dimensional
 
 **Nội dung bài học**
 
@@ -210,7 +222,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Phân biệt được ba lớp data model và liên kết chúng trong cùng một bài toán.
 - Thiết kế được star schema bản nháp với grain, key, fact/dimension và KPI rõ ràng.
 
-### Tuần 16 — Data Warehouse, Data Lake, Lakehouse & pipelines
+### Tuần 17 — Data Warehouse, Data Lake, Lakehouse & pipelines
 
 **Nội dung bài học**
 
@@ -222,7 +234,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - So sánh được các kiến trúc và giải thích lựa chọn phù hợp cho case mẫu.
 - Vẽ được data flow từ source đến data mart, thể hiện rõ bước xử lý và quality check.
 
-### Tuần 17 — Mini Project 2: Data platform foundation cho BI
+### Tuần 18 — Mini Project 2: Data platform foundation cho BI
 
 **Nội dung bài học**
 
@@ -234,7 +246,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Trình bày được architecture và data model dự kiến cho Mini Project.
 - Xác định được cách tính KPI, các test cần có và phần còn thiếu để data mart sẵn sàng cho dashboard.
 
-### Tuần 18 — Review & tổng kết — SQL, Data Modeling & Architecture
+### Tuần 19 — Review & tổng kết — SQL, Data Modeling & Architecture
 
 **Nội dung bài học**
 
@@ -248,7 +260,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 ## BI, Thống kê & EDA
 
-### Tuần 19 — Thống kê mô tả và đọc dữ liệu
+### Tuần 20 — Thống kê mô tả và đọc dữ liệu
 
 **Nội dung bài học**
 
@@ -263,7 +275,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Nhận diện được phân phối lệch, outlier và mẫu không đại diện.
 - Lựa chọn được cách tóm tắt dữ liệu phù hợp với câu hỏi phân tích.
 
-### Tuần 20 — So sánh nhóm, A/B test và độ không chắc chắn
+### Tuần 21 — So sánh nhóm, A/B test và độ không chắc chắn
 
 **Nội dung bài học**
 
@@ -278,7 +290,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Đọc được kết quả A/B test đã tính sẵn.
 - Trả lời được ba câu hỏi: khác biệt bao nhiêu, có đáng tin và có đáng hành động hay không.
 
-### Tuần 21 — EDA có cấu trúc và tìm insight
+### Tuần 22 — EDA có cấu trúc và tìm insight
 
 **Nội dung bài học**
 
@@ -293,7 +305,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Phát hiện được các vấn đề dữ liệu và biến động KPI đáng chú ý.
 - Viết được insight có bằng chứng và nêu rõ giới hạn của kết luận.
 
-### Tuần 22 — Thiết kế management dashboard
+### Tuần 23 — Thiết kế management dashboard
 
 **Nội dung bài học**
 
@@ -308,7 +320,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Chọn được KPI và biểu đồ phù hợp với câu hỏi quản trị.
 - Phát hiện và chỉnh sửa được các lỗi phổ biến về layout, chart và thông tin thừa.
 
-### Tuần 23 — Data storytelling: từ evidence đến recommendation
+### Tuần 24 — Data storytelling: từ evidence đến recommendation
 
 **Nội dung bài học**
 
@@ -323,7 +335,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Đưa ra được recommendation có căn cứ và phù hợp với dữ liệu.
 - Phân biệt được kết luận có bằng chứng với nhận định mang tính suy đoán.
 
-### Tuần 24 — Case tích hợp và tổng kết — BI, Thống kê & EDA
+### Tuần 25 — Case tích hợp và tổng kết — BI, Thống kê & EDA
 
 **Nội dung bài học**
 
@@ -340,7 +352,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 ## Toán nền tảng
 
-### Tuần 25 — Đại số tuyến tính cho Machine Learning
+### Tuần 26 — Đại số tuyến tính cho Machine Learning
 
 **Nội dung bài học**
 
@@ -356,7 +368,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Hiểu và sử dụng được norm để đo độ lớn hoặc khoảng cách.
 - Giải thích được ý nghĩa của trị riêng, vector riêng và phân rã trị riêng trong các bài toán ML.
 
-### Tuần 26 — Giải tích và tối ưu cho Machine Learning
+### Tuần 27 — Giải tích và tối ưu cho Machine Learning
 
 **Nội dung bài học**
 
@@ -372,7 +384,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Hiểu vai trò của tích phân trong xác suất và mô hình hóa.
 - Giải thích được cách tối ưu và gradient descent giúp mô hình học.
 
-### Tuần 27 — Xác suất và thống kê cho Machine Learning
+### Tuần 28 — Xác suất và thống kê cho Machine Learning
 
 **Nội dung bài học**
 
@@ -390,7 +402,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 ## ML nền tảng
 
-### Tuần 28 — Tổng quan và xác định bài toán ML
+### Tuần 29 — Tổng quan và xác định bài toán ML
 
 **Nội dung bài học**
 
@@ -405,7 +417,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Xác định được loại bài toán, input, output và đơn vị dự đoán.
 - Mô tả được giá trị kỳ vọng và cách sử dụng kết quả mô hình.
 
-### Tuần 29 — Feature, label và dữ liệu cho Machine Learning
+### Tuần 30 — Feature, label và dữ liệu cho Machine Learning
 
 **Nội dung bài học**
 
@@ -420,7 +432,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Lập được danh sách dữ liệu cần sử dụng và thời điểm dữ liệu có sẵn.
 - Nhận diện được feature không hợp lệ hoặc có nguy cơ gây leakage.
 
-### Tuần 30 — Data split và quy trình thử nghiệm ML
+### Tuần 31 — Data split và quy trình thử nghiệm ML
 
 **Nội dung bài học**
 
@@ -435,7 +447,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Lựa chọn được phương pháp chia dữ liệu phù hợp với bối cảnh.
 - Mô tả được quy trình huấn luyện và đánh giá tránh sử dụng sai dữ liệu.
 
-### Tuần 31 — Baseline và metric theo mục tiêu nghiệp vụ
+### Tuần 32 — Baseline và metric theo mục tiêu nghiệp vụ
 
 **Nội dung bài học**
 
@@ -450,7 +462,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Chọn được metric dựa trên mục tiêu và chi phí sai sót.
 - So sánh được kết quả mô hình với baseline bằng cùng một tiêu chí.
 
-### Tuần 32 — Data leakage và checkpoint — ML nền tảng
+### Tuần 33 — Data leakage và checkpoint — ML nền tảng
 
 **Nội dung bài học**
 
@@ -467,7 +479,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 ## ML ứng dụng
 
-### Tuần 33 — Hồi quy tuyến tính và bài toán dự báo
+### Tuần 34 — Hồi quy tuyến tính và bài toán dự báo
 
 **Nội dung bài học**
 
@@ -481,7 +493,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Chạy và đánh giá được mô hình Linear Regression.
 - Diễn giải được kết quả và giới hạn cơ bản của mô hình.
 
-### Tuần 34 — Phân loại với Logistic Regression
+### Tuần 35 — Phân loại với Logistic Regression
 
 **Nội dung bài học**
 
@@ -495,7 +507,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Lựa chọn được ngưỡng và metric theo mục tiêu nghiệp vụ.
 - Diễn giải được kết quả dự đoán và các lỗi phân loại.
 
-### Tuần 35 — Decision Tree và Random Forest
+### Tuần 36 — Decision Tree và Random Forest
 
 **Nội dung bài học**
 
@@ -509,7 +521,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - So sánh được mô hình tuyến tính với mô hình cây.
 - Sử dụng được Decision Tree hoặc Random Forest cho bài toán đơn giản.
 
-### Tuần 36 — Đánh giá và kiểm chứng mô hình
+### Tuần 37 — Đánh giá và kiểm chứng mô hình
 
 **Nội dung bài học**
 
@@ -523,7 +535,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Nhận diện được dấu hiệu overfitting và leakage.
 - So sánh được các mô hình bằng metric phù hợp và nhất quán.
 
-### Tuần 37 — Tiền xử lý, pipeline và tuning cơ bản
+### Tuần 38 — Tiền xử lý, pipeline và tuning cơ bản
 
 **Nội dung bài học**
 
@@ -537,7 +549,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Xây dựng được pipeline preprocessing và modeling cơ bản.
 - Thực hiện được tuning có kiểm soát và đánh giá lại kết quả.
 
-### Tuần 38 — Phân cụm với K-means
+### Tuần 39 — Phân cụm với K-means
 
 **Nội dung bài học**
 
@@ -551,7 +563,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Chạy và diễn giải được kết quả K-means.
 - Trình bày được đặc điểm, giá trị và giới hạn của các cụm.
 
-### Tuần 39 — Lab ML tích hợp có hướng dẫn
+### Tuần 40 — Lab ML tích hợp có hướng dẫn
 
 **Nội dung bài học**
 
@@ -565,7 +577,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Phát hiện và sửa được các lỗi phổ biến trong dữ liệu hoặc pipeline.
 - Giải thích được lý do lựa chọn mô hình và metric.
 
-### Tuần 40 — Mini Project ML end-to-end
+### Tuần 41 — Mini Project ML end-to-end
 
 **Nội dung bài học**
 
@@ -579,7 +591,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Trình bày được kết quả cho người không chuyên.
 - Đưa ra được khuyến nghị dựa trên dữ liệu và nêu rõ giới hạn.
 
-### Tuần 41 — Review & tổng kết — ML ứng dụng
+### Tuần 42 — Review & tổng kết — ML ứng dụng
 
 **Nội dung bài học**
 
@@ -595,7 +607,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 ## AI và LLM
 
-### Tuần 42 — Deep Learning, CNN và Transformer tổng quan
+### Tuần 43 — Deep Learning, CNN và Transformer tổng quan
 
 **Nội dung bài học**
 
@@ -610,7 +622,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Hiểu vai trò cơ bản của CNN và Transformer.
 - Chọn được hướng tiếp cận theo loại dữ liệu.
 
-### Tuần 43 — Sử dụng mô hình AI được huấn luyện sẵn
+### Tuần 44 — Sử dụng mô hình AI được huấn luyện sẵn
 
 **Nội dung bài học**
 
@@ -625,7 +637,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - So sánh được tự xây mô hình và dùng dịch vụ AI.
 - Nhận biết các yếu tố cần cân nhắc khi triển khai.
 
-### Tuần 44 — Nền tảng Generative AI và Large Language Model
+### Tuần 45 — Nền tảng Generative AI và Large Language Model
 
 **Nội dung bài học**
 
@@ -640,7 +652,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Nhận diện được use case phù hợp và không phù hợp.
 - Kiểm tra kết quả thay vì mặc định tin tưởng mô hình.
 
-### Tuần 45 — Prompt Engineering thực dụng
+### Tuần 46 — Prompt Engineering thực dụng
 
 **Nội dung bài học**
 
@@ -655,7 +667,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Cải thiện được độ ổn định của đầu ra.
 - Tạo được một quy trình làm việc có AI hỗ trợ.
 
-### Tuần 46 — Embeddings và RAG cơ bản
+### Tuần 47 — Embeddings và RAG cơ bản
 
 **Nội dung bài học**
 
@@ -670,7 +682,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Xây dựng hoặc cấu hình được một demo RAG cơ bản.
 - Đánh giá được chất lượng truy xuất và câu trả lời.
 
-### Tuần 47 — Thiết kế giải pháp AI và dự án tổng kết
+### Tuần 48 — Thiết kế giải pháp AI và dự án tổng kết
 
 **Nội dung bài học**
 
@@ -685,7 +697,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Xác định được rủi ro, cách kiểm soát và tiêu chí thành công.
 - Trình bày được prototype hoặc kế hoạch ứng dụng AI.
 
-### Tuần 48 — Review & tổng kết — AI và LLM
+### Tuần 49 — Review & tổng kết — AI và LLM
 
 **Nội dung bài học**
 
@@ -701,7 +713,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 ## Production & MLOps
 
-### Tuần 49 — Chuẩn bị mô hình để triển khai
+### Tuần 50 — Chuẩn bị mô hình để triển khai
 
 **Nội dung bài học**
 
@@ -716,7 +728,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Chạy được hàm prediction với dữ liệu đầu vào mới.
 - Chuẩn bị được các file cần thiết để triển khai application.
 
-### Tuần 50 — Xây dựng prediction API với FastAPI
+### Tuần 51 — Xây dựng prediction API với FastAPI
 
 **Nội dung bài học**
 
@@ -731,7 +743,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Gửi được request và đọc được response trả về.
 - Xử lý được một số lỗi phổ biến về input, dependency và đường dẫn.
 
-### Tuần 51 — Docker và triển khai ứng dụng ML
+### Tuần 52 — Docker và triển khai ứng dụng ML
 
 **Nội dung bài học**
 
@@ -748,7 +760,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 ## Capstone
 
-### Tuần 52 — Sprint 1: scope và dữ liệu
+### Tuần 53 — Sprint 1: scope và dữ liệu
 
 **Nội dung bài học**
 
@@ -760,7 +772,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Chốt được problem statement, scope, deliverable và evaluation criteria.
 - Xác định được data source, vấn đề cần xử lý, owner và project milestone.
 
-### Tuần 53 — Sprint 2: xây dựng và rà soát
+### Tuần 54 — Sprint 2: xây dựng và rà soát
 
 **Nội dung bài học**
 
@@ -772,7 +784,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Trình bày được end-to-end flow và kết quả evaluation ban đầu của beta version.
 - Xác định được issue, phần còn thiếu và thứ tự ưu tiên hoàn thiện trước demo.
 
-### Tuần 54 — Final demo
+### Tuần 55 — Final demo
 
 **Nội dung bài học**
 
@@ -784,7 +796,7 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Demo được sản phẩm kèm repo, run guide và result report.
 - Giải thích được technical decision, limitation của solution và các ưu tiên tiếp theo.
 
-### Tuần 55 — Review & tổng kết — Capstone
+### Tuần 56 — Review & tổng kết — Capstone
 
 **Nội dung bài học**
 

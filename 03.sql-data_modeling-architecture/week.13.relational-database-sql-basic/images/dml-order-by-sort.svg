@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
+<title id="title">ORDER BY sắp xếp kết quả theo giá giảm dần</title>
+<desc id="desc">Đầu vào theo mã gồm Áo 100000, Túi 150000, Bút 10000, Sổ 30000, Mũ 80000. Sắp xếp theo unit_price DESC cho thứ tự Túi, Áo, Mũ, Sổ, Bút. Vẫn có đủ 5 dòng.</desc>
+<defs><style>.title{font:700 23px Arial,sans-serif;fill:#0f172a}.head{font:700 17px Arial,sans-serif;fill:#0f172a}.text{font:16px Arial,sans-serif;fill:#334155}.small{font:14px Arial,sans-serif;fill:#475569}.code{font:15px Consolas,monospace;fill:#334155}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#64748b"/></marker></defs>
+<rect width="1000" height="380" rx="18" fill="#f8fafc"/>
+<text x="500" y="35" text-anchor="middle" class="title">ORDER BY — đổi thứ tự, không lọc bớt dòng</text>
+<text x="204" y="74" text-anchor="middle" class="head">Đầu vào minh họa</text><text x="796" y="74" text-anchor="middle" class="head">Giá cao trước: vẫn 5 dòng</text>
+<rect x="24" y="94" width="360" height="198" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<path d="M24 126H384M24 159H384M24 192H384M24 225H384M24 258H384" stroke="#e2e8f0"/>
+<text x="48" y="116" class="head">Sản phẩm</text><text x="266" y="116" class="head">Giá</text>
+<text x="48" y="148" class="text">Áo</text><text x="266" y="148" class="text">100000</text>
+<text x="48" y="181" class="text">Túi</text><text x="266" y="181" class="text">150000</text>
+<text x="48" y="214" class="text">Bút</text><text x="266" y="214" class="text">10000</text>
+<text x="48" y="247" class="text">Sổ</text><text x="266" y="247" class="text">30000</text>
+<text x="48" y="280" class="text">Mũ</text><text x="266" y="280" class="text">80000</text>
+<text x="500" y="155" text-anchor="middle" class="head">ORDER BY</text><text x="500" y="182" text-anchor="middle" class="code">unit_price DESC</text>
+<line x1="402" y1="210" x2="595" y2="210" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="500" y="239" text-anchor="middle" class="small">DESC: giảm dần</text>
+<rect x="616" y="94" width="360" height="198" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+<path d="M616 126H976M616 159H976M616 192H976M616 225H976M616 258H976" stroke="#ddd6fe"/>
+<text x="640" y="116" class="head">Sản phẩm</text><text x="858" y="116" class="head">Giá</text>
+<text x="640" y="148" class="text">Túi</text><text x="858" y="148" class="text">150000</text>
+<text x="640" y="181" class="text">Áo</text><text x="858" y="181" class="text">100000</text>
+<text x="640" y="214" class="text">Mũ</text><text x="858" y="214" class="text">80000</text>
+<text x="640" y="247" class="text">Sổ</text><text x="858" y="247" class="text">30000</text>
+<text x="640" y="280" class="text">Bút</text><text x="858" y="280" class="text">10000</text>
+<text x="500" y="331" text-anchor="middle" class="text">Sắp xếp cách hiển thị kết quả, không đổi giá trị hoặc thứ tự lưu vật lý của bảng.</text>
+<text x="500" y="360" text-anchor="middle" class="small">Dùng giá ban đầu, trước bước UPDATE/DELETE. ASC: tăng dần; DESC: giảm dần.</text>
+</svg>

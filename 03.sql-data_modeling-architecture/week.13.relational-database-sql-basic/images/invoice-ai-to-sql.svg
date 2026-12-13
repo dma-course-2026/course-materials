@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img" aria-labelledby="title desc">
+  <title id="title">Từ ảnh hóa đơn đến báo cáo doanh thu bằng AI và SQL</title>
+  <desc id="desc">Ảnh hóa đơn được AI hoặc OCR nhận dạng và trích xuất ngày mua, số hóa đơn, tổng tiền. Sau bước kiểm tra và sửa sai, dữ liệu được lưu thành bảng trong PostgreSQL. SQL tổng hợp doanh thu theo ngày.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#64748b"/></marker>
+    <style>
+      .title { font: 700 23px Arial, sans-serif; fill: #0f172a; }
+      .heading { font: 700 18px Arial, sans-serif; fill: #0f172a; }
+      .text { font: 15px Arial, sans-serif; fill: #334155; }
+      .small { font: 13px Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+  <rect width="1080" height="420" rx="18" fill="#f8fafc"/>
+  <text x="540" y="38" text-anchor="middle" class="title">AI trích xuất nội dung — SQL khai thác dữ liệu dạng bảng</text>
+
+  <rect x="20" y="83" width="180" height="245" rx="13" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="110" y="115" text-anchor="middle" class="heading">1. Ảnh hóa đơn</text>
+  <rect x="58" y="138" width="104" height="125" rx="5" fill="#fff" stroke="#fb923c"/>
+  <text x="110" y="163" text-anchor="middle" class="small">HÓA ĐƠN</text>
+  <path d="M73 180H147 M73 194H136 M73 208H147 M73 222H132 M73 244H147" stroke="#fed7aa" stroke-width="3" stroke-linecap="round"/>
+  <text x="110" y="298" text-anchor="middle" class="text">Dữ liệu phi cấu trúc</text>
+
+  <line x1="208" y1="200" x2="242" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="253" y="83" width="180" height="245" rx="13" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="343" y="115" text-anchor="middle" class="heading">2. AI / OCR</text>
+  <text x="343" y="159" text-anchor="middle" class="text">Nhận dạng chữ</text>
+  <text x="343" y="184" text-anchor="middle" class="text">Trích xuất thông tin</text>
+  <rect x="267" y="207" width="152" height="73" rx="7" fill="#fff" stroke="#ddd6fe"/>
+  <text x="343" y="228" text-anchor="middle" class="small">Ngày mua</text>
+  <text x="343" y="249" text-anchor="middle" class="small">Số hóa đơn</text>
+  <text x="343" y="270" text-anchor="middle" class="small">Tổng tiền</text>
+  <text x="343" y="307" text-anchor="middle" class="small">OCR: nhận dạng chữ trong ảnh</text>
+
+  <line x1="441" y1="200" x2="475" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="486" y="83" width="156" height="245" rx="13" fill="#fffbeb" stroke="#fbbf24"/>
+  <text x="564" y="115" text-anchor="middle" class="heading">3. Kiểm tra</text>
+  <circle cx="564" cy="177" r="28" fill="#fff" stroke="#fbbf24"/>
+  <path d="M550 177L560 187L579 166" fill="none" stroke="#b45309" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="564" y="237" text-anchor="middle" class="text">Đối chiếu ảnh gốc</text>
+  <text x="564" y="264" text-anchor="middle" class="text">Sửa sai, thiếu</text>
+
+  <line x1="650" y1="200" x2="684" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="695" y="83" width="170" height="245" rx="13" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="780" y="115" text-anchor="middle" class="heading">4. PostgreSQL</text>
+  <rect x="714" y="148" width="132" height="94" rx="5" fill="#fff" stroke="#93c5fd"/>
+  <path d="M714 175H846 M714 198H846 M714 220H846 M758 148V242 M802 148V242" fill="none" stroke="#bfdbfe"/>
+  <text x="780" y="277" text-anchor="middle" class="text">Lưu thành bảng</text>
+  <text x="780" y="301" text-anchor="middle" class="small">Dữ liệu có cấu trúc</text>
+
+  <line x1="873" y1="200" x2="907" y2="200" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="918" y="83" width="142" height="245" rx="13" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="989" y="115" text-anchor="middle" class="heading">5. SQL</text>
+  <path d="M944 226V162 M944 226H1036" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="955" y="193" width="15" height="33" rx="2" fill="#6ee7b7"/>
+  <rect x="980" y="177" width="15" height="49" rx="2" fill="#34d399"/>
+  <rect x="1005" y="151" width="15" height="75" rx="2" fill="#10b981"/>
+  <text x="989" y="265" text-anchor="middle" class="text">Tổng doanh thu</text>
+  <text x="989" y="289" text-anchor="middle" class="text">theo ngày</text>
+  <text x="989" y="314" text-anchor="middle" class="small">Kết quả tổng hợp</text>
+
+  <text x="540" y="366" text-anchor="middle" class="text">AI có thể trích xuất sai; cần kiểm tra trước khi đưa dữ liệu vào tính toán.</text>
+  <text x="540" y="394" text-anchor="middle" class="small">Các cột biểu đồ chỉ minh họa kết quả, không thể hiện số liệu thực tế.</text>
+</svg>

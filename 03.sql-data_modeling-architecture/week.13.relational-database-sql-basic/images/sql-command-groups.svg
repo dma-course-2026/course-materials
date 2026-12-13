@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-labelledby="title desc">
+  <title id="title">Bốn nhóm lệnh SQL</title>
+  <desc id="desc">DDL quản lý cấu trúc, DML đọc và thao tác dòng dữ liệu, DCL quản lý quyền, TCL kiểm soát giao dịch. Bài nhập môn tập trung vào DDL và DML.</desc>
+  <defs><style>
+    .title { font: 700 23px Arial, sans-serif; fill: #0f172a; }
+    .heading { font: 700 25px Arial, sans-serif; fill: #0f172a; }
+    .text { font: 16px Arial, sans-serif; fill: #334155; }
+    .code { font: 14px Consolas, monospace; fill: #334155; }
+    .small { font: 14px Arial, sans-serif; fill: #64748b; }
+  </style></defs>
+  <rect width="1040" height="300" rx="18" fill="#f8fafc"/>
+  <text x="520" y="38" text-anchor="middle" class="title">SQL không chỉ có truy vấn</text>
+  <rect x="24" y="72" width="230" height="206" rx="13" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+  <text x="139" y="115" text-anchor="middle" class="heading">DDL</text>
+  <text x="139" y="150" text-anchor="middle" class="text">Quản lý cấu trúc</text>
+  <text x="139" y="187" text-anchor="middle" class="code">CREATE · ALTER · DROP</text>
+  <text x="139" y="246" text-anchor="middle" class="text">Tập trung trong bài</text>
+  <rect x="278" y="72" width="230" height="206" rx="13" fill="#ecfdf5" stroke="#34d399" stroke-width="2"/>
+  <text x="393" y="115" text-anchor="middle" class="heading">DML</text>
+  <text x="393" y="150" text-anchor="middle" class="text">Đọc và thao tác dòng</text>
+  <text x="393" y="187" text-anchor="middle" class="code">SELECT · INSERT</text>
+  <text x="393" y="211" text-anchor="middle" class="code">UPDATE · DELETE</text>
+  <text x="393" y="246" text-anchor="middle" class="text">Tập trung trong bài</text>
+  <rect x="532" y="72" width="230" height="206" rx="13" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="647" y="115" text-anchor="middle" class="heading">DCL</text>
+  <text x="647" y="150" text-anchor="middle" class="text">Quản lý quyền</text>
+  <text x="647" y="187" text-anchor="middle" class="code">GRANT · REVOKE</text>
+  <text x="647" y="246" text-anchor="middle" class="small">Chỉ cần nhận diện</text>
+  <rect x="786" y="72" width="230" height="206" rx="13" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="901" y="115" text-anchor="middle" class="heading">TCL</text>
+  <text x="901" y="150" text-anchor="middle" class="text">Kiểm soát giao dịch</text>
+  <text x="901" y="187" text-anchor="middle" class="code">COMMIT · ROLLBACK</text>
+  <text x="901" y="246" text-anchor="middle" class="small">Chỉ cần nhận diện</text>
+</svg>
