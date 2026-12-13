@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
+<title id="title">WHERE lọc các dòng phù hợp</title>
+<desc id="desc">Bảng đầu vào có Áo tồn 5, Túi tồn 0, Bút tồn 10, Sổ tồn 8, Mũ tồn 3. Điều kiện stock_quantity lớn hơn 0 giữ Áo, Bút, Sổ, Mũ trong kết quả. Bảng nguồn vẫn có 5 dòng.</desc>
+<defs><style>.title{font:700 23px Arial,sans-serif;fill:#0f172a}.head{font:700 17px Arial,sans-serif;fill:#0f172a}.text{font:16px Arial,sans-serif;fill:#334155}.small{font:14px Arial,sans-serif;fill:#475569}.code{font:15px Consolas,monospace;fill:#334155}</style><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#64748b"/></marker></defs>
+<rect width="1000" height="380" rx="18" fill="#f8fafc"/>
+<text x="500" y="35" text-anchor="middle" class="title">WHERE — chọn dòng, không xóa dữ liệu nguồn</text>
+<text x="204" y="74" text-anchor="middle" class="head">Đầu vào: 5 sản phẩm</text>
+<text x="796" y="74" text-anchor="middle" class="head">Kết quả: 4 sản phẩm còn tồn</text>
+<rect x="24" y="94" width="360" height="198" rx="8" fill="#fff" stroke="#cbd5e1"/>
+<path d="M25 157H383V190H25Z" fill="#f1f5f9"/>
+<path d="M24 126H384M24 159H384M24 192H384M24 225H384M24 258H384" stroke="#e2e8f0"/>
+<text x="47" y="116" class="head">Mã</text><text x="137" y="116" class="head">Sản phẩm</text><text x="306" y="116" class="head">Tồn</text>
+<text x="53" y="148" class="text">1</text><text x="137" y="148" class="text">Áo</text><text x="313" y="148" class="text">5</text>
+<text x="53" y="181" class="text">2</text><text x="137" y="181" class="text">Túi</text><text x="313" y="181" class="text">0</text>
+<text x="53" y="214" class="text">3</text><text x="137" y="214" class="text">Bút</text><text x="313" y="214" class="text">10</text>
+<text x="53" y="247" class="text">4</text><text x="137" y="247" class="text">Sổ</text><text x="313" y="247" class="text">8</text>
+<text x="53" y="280" class="text">5</text><text x="137" y="280" class="text">Mũ</text><text x="313" y="280" class="text">3</text>
+<text x="500" y="155" text-anchor="middle" class="head">WHERE</text><text x="500" y="182" text-anchor="middle" class="code">stock_quantity &gt; 0</text>
+<line x1="402" y1="210" x2="595" y2="210" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="500" y="239" text-anchor="middle" class="small">Túi không phù hợp</text>
+<rect x="616" y="94" width="360" height="165" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<path d="M616 126H976M616 159H976M616 192H976M616 225H976" stroke="#bfdbfe"/>
+<text x="639" y="116" class="head">Mã</text><text x="729" y="116" class="head">Sản phẩm</text><text x="898" y="116" class="head">Tồn</text>
+<text x="645" y="148" class="text">1</text><text x="729" y="148" class="text">Áo</text><text x="905" y="148" class="text">5</text>
+<text x="645" y="181" class="text">3</text><text x="729" y="181" class="text">Bút</text><text x="905" y="181" class="text">10</text>
+<text x="645" y="214" class="text">4</text><text x="729" y="214" class="text">Sổ</text><text x="905" y="214" class="text">8</text>
+<text x="645" y="247" class="text">5</text><text x="729" y="247" class="text">Mũ</text><text x="905" y="247" class="text">3</text>
+<text x="500" y="331" text-anchor="middle" class="text">Trong SELECT, WHERE chỉ lọc kết quả; bản ghi Túi vẫn nằm trong bảng.</text>
+<text x="500" y="360" text-anchor="middle" class="small">Dùng dữ liệu mẫu ban đầu; thứ tự dòng chỉ minh họa, không được đảm bảo bởi WHERE.</text>
+</svg>

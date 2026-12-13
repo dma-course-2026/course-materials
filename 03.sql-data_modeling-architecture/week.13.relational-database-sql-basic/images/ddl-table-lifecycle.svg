@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="330" viewBox="0 0 1040 330" role="img" aria-labelledby="title desc">
+  <title id="title">DDL: tạo bảng, thay đổi cấu trúc, xóa bảng</title>
+  <desc id="desc">CREATE TABLE tạo bảng với các cột và quy tắc. ALTER TABLE thêm, đổi tên hoặc xóa cột. DROP TABLE xóa bảng và dữ liệu. Chỉ thực hành trên bảng public.ddl_products.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#64748b"/></marker>
+    <style>
+      .title { font: 700 23px Arial, sans-serif; fill: #0f172a; }
+      .heading { font: 700 20px Consolas, monospace; fill: #0f172a; }
+      .text { font: 16px Arial, sans-serif; fill: #334155; }
+      .small { font: 14px Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+  <rect width="1040" height="330" rx="18" fill="#f8fafc"/>
+  <text x="520" y="39" text-anchor="middle" class="title">DDL quản lý cấu trúc bảng</text>
+  <rect x="24" y="74" width="288" height="198" rx="14" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="168" y="112" text-anchor="middle" class="heading">CREATE TABLE</text>
+  <text x="168" y="143" text-anchor="middle" class="text">Tạo bảng và quy tắc dữ liệu</text>
+  <rect x="62" y="165" width="212" height="72" rx="5" fill="#fff" stroke="#93c5fd"/>
+  <path d="M62 189H274 M62 213H274 M128 165V237 M200 165V237" fill="none" stroke="#bfdbfe"/>
+  <text x="95" y="182" text-anchor="middle" class="small">Mã</text>
+  <text x="164" y="182" text-anchor="middle" class="small">Tên</text>
+  <text x="237" y="182" text-anchor="middle" class="small">Giá</text>
+  <line x1="324" y1="173" x2="362" y2="173" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="376" y="74" width="288" height="198" rx="14" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="520" y="112" text-anchor="middle" class="heading">ALTER TABLE</text>
+  <text x="520" y="143" text-anchor="middle" class="text">Thay đổi cấu trúc bảng đã có</text>
+  <rect x="399" y="165" width="242" height="72" rx="5" fill="#fff" stroke="#c4b5fd"/>
+  <rect x="574" y="166" width="66" height="70" fill="#ede9fe"/>
+  <path d="M399 189H641 M399 213H641 M455 165V237 M518 165V237 M574 165V237" fill="none" stroke="#ddd6fe"/>
+  <text x="427" y="182" text-anchor="middle" class="small">Mã</text>
+  <text x="487" y="182" text-anchor="middle" class="small">Tên</text>
+  <text x="546" y="182" text-anchor="middle" class="small">Giá</text>
+  <text x="607" y="182" text-anchor="middle" class="small">Ghi chú</text>
+  <line x1="676" y1="173" x2="714" y2="173" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="728" y="74" width="288" height="198" rx="14" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="872" y="112" text-anchor="middle" class="heading">DROP TABLE</text>
+  <text x="872" y="143" text-anchor="middle" class="text">Xóa cả bảng cùng dữ liệu</text>
+  <rect x="766" y="165" width="212" height="72" rx="5" fill="#fff" stroke="#fed7aa" stroke-dasharray="5 4"/>
+  <text x="872" y="207" text-anchor="middle" class="text">Bảng không còn tồn tại</text>
+  <text x="520" y="308" text-anchor="middle" class="small">Chỉ demo trên public.ddl_products — không dùng bảng công việc hoặc xóa database.</text>
+</svg>

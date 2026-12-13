@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="410" viewBox="0 0 1080 410" role="img" aria-labelledby="title desc">
+  <title id="title">Ba loại dữ liệu theo cách tổ chức nội dung</title>
+  <desc id="desc">Dữ liệu có cấu trúc được minh họa bằng bảng khách hàng; bán cấu trúc bằng JSON có khóa và danh sách; phi cấu trúc bằng hình ảnh, âm thanh và văn bản tự do.</desc>
+  <defs>
+    <style>
+      .title { font: 700 24px Arial, sans-serif; fill: #0f172a; }
+      .heading { font: 700 20px Arial, sans-serif; fill: #0f172a; }
+      .text { font: 16px Arial, sans-serif; fill: #334155; }
+      .small { font: 14px Arial, sans-serif; fill: #475569; }
+      .code { font: 15px Consolas, monospace; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1080" height="410" rx="18" fill="#f8fafc"/>
+  <text x="540" y="39" text-anchor="middle" class="title">Phân loại dữ liệu nguồn</text>
+
+  <rect x="24" y="66" width="328" height="298" rx="15" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="188" y="102" text-anchor="middle" class="heading">Có cấu trúc</text>
+  <text x="188" y="128" text-anchor="middle" class="small">Structured data</text>
+  <rect x="44" y="153" width="288" height="125" rx="6" fill="#fff" stroke="#93c5fd"/>
+  <path d="M44 190H332 M44 219H332 M44 248H332 M98 153V278 M193 153V278" fill="none" stroke="#bfdbfe"/>
+  <text x="71" y="177" text-anchor="middle" class="small">ID</text>
+  <text x="145" y="177" text-anchor="middle" class="small">Tên</text>
+  <text x="262" y="177" text-anchor="middle" class="small">Thành phố</text>
+  <text x="71" y="210" text-anchor="middle" class="small">1</text>
+  <text x="145" y="210" text-anchor="middle" class="small">An</text>
+  <text x="262" y="210" text-anchor="middle" class="small">Hà Nội</text>
+  <text x="71" y="239" text-anchor="middle" class="small">2</text>
+  <text x="145" y="239" text-anchor="middle" class="small">Bình</text>
+  <text x="262" y="239" text-anchor="middle" class="small">Đà Nẵng</text>
+  <text x="71" y="268" text-anchor="middle" class="small">3</text>
+  <text x="145" y="268" text-anchor="middle" class="small">Chi</text>
+  <text x="262" y="268" text-anchor="middle" class="small">Hà Nội</text>
+  <text x="188" y="312" text-anchor="middle" class="text">Dòng, cột và quy tắc rõ ràng</text>
+  <text x="188" y="339" text-anchor="middle" class="small">Ví dụ: bảng khách hàng, đơn hàng</text>
+
+  <rect x="376" y="66" width="328" height="298" rx="15" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="540" y="102" text-anchor="middle" class="heading">Bán cấu trúc</text>
+  <text x="540" y="128" text-anchor="middle" class="small">Semi-structured data</text>
+  <rect x="396" y="153" width="288" height="125" rx="6" fill="#fff" stroke="#ddd6fe"/>
+  <text x="411" y="176" class="code">{</text>
+  <text x="425" y="199" class="code">"customer_id": 1,</text>
+  <text x="425" y="222" class="code">"name": "An",</text>
+  <text x="425" y="245" class="code">"tags": ["new", "vip"]</text>
+  <text x="411" y="268" class="code">}</text>
+  <text x="540" y="312" text-anchor="middle" class="text">Có khóa/thẻ, tổ chức linh hoạt</text>
+  <text x="540" y="339" text-anchor="middle" class="small">Ví dụ: JSON, XML</text>
+
+  <rect x="728" y="66" width="328" height="298" rx="15" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="892" y="102" text-anchor="middle" class="heading">Phi cấu trúc</text>
+  <text x="892" y="128" text-anchor="middle" class="small">Unstructured data</text>
+  <rect x="756" y="159" width="96" height="72" rx="7" fill="#fff" stroke="#fb923c"/>
+  <circle cx="828" cy="178" r="8" fill="#fdba74"/>
+  <path d="M762 220L788 192L808 211L819 201L846 225" fill="#ffedd5" stroke="#fb923c" stroke-width="2"/>
+  <path d="M879 194V208 M889 183V219 M899 170V232 M909 181V221 M919 189V213 M929 176V226 M939 187V215 M949 194V208 M959 184V220 M969 193V209 M979 188V214 M989 195V207 M999 190V212 M1009 197V205" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
+  <text x="892" y="265" text-anchor="middle" class="small">Ảnh · Ghi âm · Văn bản tự do</text>
+  <text x="892" y="312" text-anchor="middle" class="text">Nội dung chưa ở dạng trường/bảng</text>
+  <text x="892" y="339" text-anchor="middle" class="small">Thường cần xử lý trước khi tổng hợp</text>
+
+  <text x="540" y="393" text-anchor="middle" class="small">Phân loại theo nội dung và cách tổ chức, không chỉ dựa vào đuôi file.</text>
+</svg>

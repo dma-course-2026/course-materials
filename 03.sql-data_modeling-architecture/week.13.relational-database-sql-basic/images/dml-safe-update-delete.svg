@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="410" viewBox="0 0 1080 410" role="img" aria-labelledby="title desc">
+  <title id="title">Xem trước, kiểm tra, thay đổi và xem lại dữ liệu</title>
+  <desc id="desc">Trước UPDATE hoặc DELETE, dùng SELECT cùng điều kiện để kiểm tra dòng dự định tác động. Chỉ chạy thay đổi nếu phạm vi đúng rồi truy vấn lại. Demo sửa sản phẩm mã 1 từ giá 100000 tồn 5 sang giá 120000 tồn 7; các dòng khác không đổi.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#64748b"/></marker>
+    <style>
+      .title { font: 700 23px Arial, sans-serif; fill: #0f172a; }
+      .heading { font: 700 18px Arial, sans-serif; fill: #0f172a; }
+      .text { font: 15px Arial, sans-serif; fill: #334155; }
+      .small { font: 14px Arial, sans-serif; fill: #475569; }
+      .code { font: 15px Consolas, monospace; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1080" height="410" rx="18" fill="#f8fafc"/>
+  <text x="540" y="38" text-anchor="middle" class="title">Đúng dòng trước khi sửa hoặc xóa</text>
+
+  <rect x="24" y="70" width="230" height="116" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="139" y="103" text-anchor="middle" class="heading">1. SELECT xem trước</text>
+  <text x="139" y="134" text-anchor="middle" class="text">Cùng điều kiện WHERE</text>
+  <text x="139" y="160" text-anchor="middle" class="small">Kiểm tra dữ liệu hiện tại</text>
+  <line x1="263" y1="128" x2="284" y2="128" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="296" y="70" width="206" height="116" rx="12" fill="#fffbeb" stroke="#fbbf24"/>
+  <text x="399" y="103" text-anchor="middle" class="heading">2. Kiểm tra phạm vi</text>
+  <text x="399" y="134" text-anchor="middle" class="text">Đúng mã và số dòng?</text>
+  <text x="399" y="160" text-anchor="middle" class="small">Không đúng thì dừng</text>
+  <line x1="511" y1="128" x2="532" y2="128" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="544" y="70" width="238" height="116" rx="12" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="663" y="103" text-anchor="middle" class="heading">3. UPDATE / DELETE</text>
+  <text x="663" y="134" text-anchor="middle" class="text">Giữ đúng điều kiện đã xem</text>
+  <text x="663" y="160" text-anchor="middle" class="small">Chỉ chạy khi phạm vi đúng</text>
+  <line x1="791" y1="128" x2="812" y2="128" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="824" y="70" width="232" height="116" rx="12" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="940" y="103" text-anchor="middle" class="heading">4. SELECT xem lại</text>
+  <text x="940" y="134" text-anchor="middle" class="text">Đúng kết quả mong đợi?</text>
+  <text x="940" y="160" text-anchor="middle" class="small">Không chỉ nhìn “thành công”</text>
+
+  <rect x="108" y="216" width="342" height="110" rx="11" fill="#fff" stroke="#cbd5e1"/>
+  <text x="279" y="244" text-anchor="middle" class="heading">Trước UPDATE — mã 1, Áo</text>
+  <text x="279" y="274" text-anchor="middle" class="code">unit_price = 100000</text>
+  <text x="279" y="301" text-anchor="middle" class="code">stock_quantity = 5</text>
+  <line x1="463" y1="272" x2="605" y2="272" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="534" y="253" text-anchor="middle" class="small">Chỉ sửa mã 1</text>
+  <rect x="618" y="216" width="342" height="110" rx="11" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="789" y="244" text-anchor="middle" class="heading">Sau UPDATE — vẫn mã 1, Áo</text>
+  <text x="789" y="274" text-anchor="middle" class="code">unit_price = 120000</text>
+  <text x="789" y="301" text-anchor="middle" class="code">stock_quantity = 7</text>
+
+  <text x="540" y="360" text-anchor="middle" class="text">Các dòng khác không đổi; UPDATE không tạo thêm dòng, DELETE không xóa cấu trúc bảng.</text>
+  <text x="540" y="390" text-anchor="middle" class="small">Quy trình kiểm tra trong bài demo một người dùng; chưa bao gồm xử lý cập nhật đồng thời.</text>
+</svg>
