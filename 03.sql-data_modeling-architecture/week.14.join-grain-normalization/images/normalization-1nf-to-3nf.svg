@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="540" viewBox="0 0 864 540" role="img" aria-labelledby="title desc">
+  <title id="title">Từ nhóm cột lặp đến ba bảng có grain rõ ràng</title>
+  <desc id="desc">Ban đầu một đơn có các cột product_1 và product_2. Bước 1NF chuyển về một dòng mỗi dòng hàng. Bước 2NF chuyển ngày đặt sang orders vì chỉ phụ thuộc order_id. Bước 3NF chuyển tên khách sang customers vì phụ thuộc customer_id.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="864" height="540" rx="20" fill="#f1f5f9"/>
+  <g font-family="system-ui, 'Segoe UI', sans-serif" fill="#0f172a">
+    <text x="28" y="42" font-size="25" font-weight="700">Chuẩn hóa đơn 101: thay đổi gì qua mỗi bước?</text>
+    <text x="28" y="69" font-size="16" fill="#334155">Vẫn cùng món, số lượng, giá, ngày đặt và khách; chỉ đổi cách lưu.</text>
+    <g stroke-width="1.4">
+      <rect x="28" y="95" width="808" height="78" rx="11" fill="#fff8ee" stroke="#e5c399"/>
+      <rect x="28" y="198" width="808" height="78" rx="11" fill="#fff" stroke="#b9c9dc"/>
+      <rect x="28" y="301" width="808" height="78" rx="11" fill="#fff" stroke="#b9c9dc"/>
+      <rect x="28" y="404" width="808" height="105" rx="11" fill="#eaf8f1" stroke="#a1cbb8"/>
+    </g>
+    <g stroke="#64748b" stroke-width="1.8" marker-end="url(#arrow)">
+      <path d="M102 173v19"/><path d="M102 276v19"/><path d="M102 379v19"/>
+    </g>
+    <g font-weight="700" font-size="18">
+      <text x="46" y="127" fill="#874b17">Bảng phẳng</text><text x="46" y="230" fill="#1e40af">1NF</text>
+      <text x="46" y="333" fill="#1e40af">2NF</text><text x="46" y="436" fill="#116252">3NF</text>
+      <text x="195" y="127">Một đơn chứa các nhóm cột lặp</text>
+      <text x="195" y="230">Một dòng mỗi dòng hàng</text>
+      <text x="195" y="333">Tách đầu đơn khỏi dòng hàng</text>
+      <text x="195" y="436">Tách thông tin khách khỏi đầu đơn</text>
+    </g>
+    <g font-size="16" fill="#334155">
+      <text x="195" y="153">Đơn 101: product_1 = Sổ, product_2 = Bút. Món thứ ba cần thêm cột.</text>
+      <text x="195" y="256">(101, 1) = Sổ; (101, 2) = Bút. Thêm món thứ ba bằng một dòng mới.</text>
+      <text x="195" y="359">order_date chỉ cần order_id → chuyển vào orders, không lặp ở dòng hàng.</text>
+      <text x="195" y="462">customer_name cần customer_id → chuyển vào customers.</text>
+      <text x="195" y="487">order_items  — order_id →  orders  — customer_id →  customers</text>
+    </g>
+  </g>
+</svg>
