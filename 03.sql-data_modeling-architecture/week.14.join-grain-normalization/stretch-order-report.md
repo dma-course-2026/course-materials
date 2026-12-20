@@ -1,6 +1,6 @@
 # Lab mở rộng — Sửa báo cáo công nợ theo đơn
 
-**Mục tiêu:** luyện JOIN, kiểm tra grain và sửa một báo cáo sai số tiền. Trước khi chạy, làm theo [script tạo dữ liệu `w14_shop`](./sql/00-setup-demo.sql). Lab chỉ đọc các bảng mẫu trong `w14_shop`, không dùng dữ liệu bài làm Tuần 13.
+**Mục tiêu:** luyện JOIN, kiểm tra grain và sửa một báo cáo sai số tiền. Trước khi chạy, làm theo [script tạo dữ liệu `w14_shop`](./sql/00-setup-demo.sql). Lab chỉ đọc dữ liệu mẫu trong `w14_shop`.
 
 ## Luyện JOIN, grain và chuẩn hóa
 

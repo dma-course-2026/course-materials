@@ -21,12 +21,12 @@ Tuần 13 ta đọc và cập nhật dữ liệu trên một bảng. Tuần này
 
 ## Dữ liệu cần chuẩn bị
 
-- **Bài 01–02:** dùng kết nối PostgreSQL/DBeaver của khóa học. Bài 01 tạo lại **5 sản phẩm** và **3 danh mục** trong hai bảng demo `public.dml_products` và `public.product_categories`. Dữ liệu sản phẩm lấy từ bài DML Tuần 13; điểm mới là `category_id` thay cột tên `category` và được khai báo FK đến PK của bảng danh mục. Không dùng `public.hw13_products`. Reset sẽ làm mất thay đổi đã lưu trong hai bảng demo.
-- **Bài 05:** giữ nguyên hai bảng trên và tạo thêm `public.stock_receipts`. Nếu đã tạo bảng này, không chạy lại bước reset bảng sản phẩm khi chưa xử lý bảng nhập hàng đang tham chiếu đến nó; xem hướng dẫn làm lại trong đề.
+- **Bài 01–02:** dùng kết nối PostgreSQL/DBeaver của khóa học. Bài 01 tạo lại **5 sản phẩm** và **3 danh mục** trong hai bảng demo `public.dml_products` và `public.product_categories`. Dữ liệu sản phẩm lấy từ bài DML Tuần 13; điểm mới là `category_id` thay cột tên `category` và được khai báo FK đến PK của bảng danh mục. Bước tạo lại làm mất dữ liệu đã lưu trong hai bảng mẫu.
+- **Bài 05:** giữ nguyên hai bảng trên và tạo thêm `public.stock_receipts`. Quy trình làm lại và cách xử lý khóa ngoại được nêu trong đề bài.
 
 ## Phần tùy chọn và mở rộng
 
 - [**Bài 04 — Chuẩn hóa từ 1NF đến 3NF**](./04-normalization-1nf-to-3nf.md) (Optional): theo cùng một bộ đơn hàng qua ba bước tổ chức lại dữ liệu. Đọc bảng và sơ đồ là đủ; không cần setup nếu không chạy truy vấn kiểm chứng.
 
 - **Trong Bài 02:** `FULL OUTER JOIN` và `CROSS JOIN` dùng cùng hai bảng của Bài 01.
-- [**Bài 03 — Grain và nhân dòng khi JOIN**](./03-grain-and-join-fanout.md) và [**Lab công nợ theo đơn**](./stretch-order-report.md): xem vì sao JOIN qua nhiều nhánh có thể làm sai tổng và cách kiểm tra. Hai phần này, cùng truy vấn kiểm chứng cuối Bài 04, dùng bộ dữ liệu riêng `w14_shop`. Chỉ khi muốn chạy chúng, chạy [script setup `w14_shop`](./sql/00-setup-demo.sql) một lần nếu schema chưa tồn tại. Bộ này độc lập với Bài 01 và bài về nhà.
+- [**Bài 03 — Grain và nhân dòng khi JOIN**](./03-grain-and-join-fanout.md) và [**Lab công nợ theo đơn**](./stretch-order-report.md): xem vì sao JOIN qua nhiều nhánh có thể làm sai tổng và cách kiểm tra. Hai phần này, cùng truy vấn kiểm chứng cuối Bài 04, dùng bộ dữ liệu riêng `w14_shop`. Chỉ khi muốn chạy chúng, chạy [script setup `w14_shop`](./sql/00-setup-demo.sql) một lần nếu schema chưa tồn tại.

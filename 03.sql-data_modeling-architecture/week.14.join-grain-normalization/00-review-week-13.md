@@ -2,7 +2,7 @@
 
 **Mục tiêu:** giải thích cách tổ chức dữ liệu, phân biệt công cụ với ngôn ngữ SQL, và dự đoán tác động của câu lệnh lên cấu trúc hoặc dữ liệu của một bảng.
 
-**Cách ôn:** chọn **một đáp án** cho mỗi câu và tự giải thích lý do trước khi mở phần đối chiếu. Không cần chạy SQL, cài lại phần mềm hay có sẵn bài làm Tuần 13. Cả 5 câu thuộc phần **Core**; nội dung **Stretch** được nhắc riêng trong tóm tắt cuối bài.
+**Cách ôn:** chọn **một đáp án** cho mỗi câu và tự giải thích lý do trước khi mở phần đối chiếu. Trả lời dựa trên dữ liệu và giả định trong đề, không cần chạy SQL. Cả 5 câu thuộc phần **Core**; nội dung **Stretch** được nhắc riêng trong tóm tắt cuối bài.
 
 ## 5 câu hỏi trắc nghiệm
 
@@ -62,7 +62,7 @@ Câu này chỉ trích bốn cột của bảng. Trong đề Tuần 13, `stock_q
 
 ### Câu 4 — Đọc kết quả truy vấn trên một bảng
 
-Giả sử `public.hw13_products` chỉ có **bốn dòng minh họa** dưới đây. `product_id` là khóa chính, `note` được phép `NULL` và giá tính bằng đồng. Không dùng trạng thái bài làm trên máy để trả lời.
+Giả sử `public.hw13_products` chỉ có **bốn dòng minh họa** dưới đây. `product_id` là khóa chính, `note` được phép `NULL` và giá tính bằng đồng.
 
 | `product_id` | `unit_price` | `stock_quantity` | `note` |
 |---:|---:|---:|---|
@@ -95,7 +95,7 @@ Kết quả là gì?
 
 ### Câu 5 — Phân biệt DDL, CRUD và phạm vi tác động
 
-Hai yêu cầu độc lập trên `public.hw13_products`: **(1)** tạm ngừng bán sản phẩm có `product_id = 2` nhưng giữ bản ghi; **(2)** bỏ cột thử nghiệm `internal_note` đã có, không đụng tới cột `note` hay xóa dòng. Kế hoạch nào đúng?
+Hai yêu cầu độc lập trên `public.hw13_products`: **(1)** tạm ngừng bán sản phẩm có `product_id = 2` nhưng giữ bản ghi; **(2)** xóa cột `internal_note` nhưng giữ cột `note` và toàn bộ dòng dữ liệu. Kế hoạch nào đúng?
 
 - **A.** Dùng `DELETE` với điều kiện `product_id = 2`, sau đó dùng `ALTER TABLE … DROP COLUMN internal_note`.
 - **B.** Dùng `SELECT` với điều kiện `product_id = 2` để kiểm tra phạm vi, rồi `UPDATE` đặt `is_active = FALSE` với cùng điều kiện và kiểm tra lại. Với cột thử nghiệm, dùng `ALTER TABLE … DROP COLUMN internal_note`.

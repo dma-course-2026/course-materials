@@ -1,6 +1,6 @@
 # 05 — Bài về nhà: Theo dõi các lần nhập hàng
 
-**Mục tiêu:** tạo bảng và thao tác với dữ liệu như Tuần 13; dùng `JOIN` để trả lời câu hỏi trên ba bảng như Tuần 14. Bài này dùng hai bảng demo của [Bài 01](./01-setup-week-14.md), **không dùng bài về nhà Tuần 13**.
+**Mục tiêu:** tạo bảng và thao tác với dữ liệu như Tuần 13; dùng `JOIN` để trả lời câu hỏi trên ba bảng như Tuần 14. Dữ liệu đầu vào là hai bảng mẫu từ [Bài 01](./01-setup-week-14.md).
 
 ## 1. Tình huống và sơ đồ dữ liệu
 
@@ -37,7 +37,7 @@ Dùng `INSERT` để nạp đúng 5 dòng sau, rồi dùng `SELECT` để kiểm
 | 104 | 4 | 2026-01-08 | 8 |
 | 105 | 4 | 2026-01-09 | 2 |
 
-**Làm lại từ đầu nếu cần:** chỉ xóa bảng `public.stock_receipts` của bài này sau khi xác nhận không cần giữ dữ liệu, rồi chạy lại phần tạo và nạp. Không dùng `CASCADE`. Nếu cần reset cả bảng sản phẩm theo hướng dẫn Bài 01, dọn bảng `stock_receipts` trước vì bảng này tham chiếu đến sản phẩm.
+**Làm lại từ đầu:** sao lưu dữ liệu cần giữ, xóa `public.stock_receipts` rồi chạy lại phần tạo và nạp bảng. Nếu cần tạo lại hai bảng mẫu của Bài 01, thực hiện sau khi đã xóa `stock_receipts` vì bảng đó có khóa ngoại đến bảng sản phẩm.
 
 ## 3. Core — Sửa, xóa và đọc lại
 

@@ -1,6 +1,6 @@
 # 01 — Từ một bảng đến nhiều bảng
 
-**Mục tiêu:** giải thích vì sao dữ liệu cửa hàng được lưu ở hai bảng, đọc quan hệ giữa sản phẩm và danh mục, rồi chuẩn bị dữ liệu cho bài tiếp theo. Bài này dùng lại dữ liệu demo trong bài DML Tuần 13, nhưng bổ sung khóa ngoại `category_id` vào bảng sản phẩm. **Không dùng bảng bài tập về nhà.**
+**Mục tiêu:** giải thích vì sao dữ liệu cửa hàng được lưu ở hai bảng, đọc quan hệ giữa sản phẩm và danh mục, rồi chuẩn bị dữ liệu cho bài tiếp theo. Bộ dữ liệu sử dụng các sản phẩm mẫu từ bài DML Tuần 13 và bổ sung khóa ngoại `category_id` vào bảng sản phẩm.
 
 ## 1. Một bảng trả lời được gì?
 
@@ -79,9 +79,9 @@ SELECT current_database(), current_user;
 
 Dùng lại **5 sản phẩm ban đầu** của [bài DML Tuần 13](../week.13.relational-database-sql-basic/04-dml-basic-postgresql.md), trước khi `UPDATE` và `DELETE`. Tạo và nạp bảng danh mục **trước** để các mã danh mục tồn tại khi nạp sản phẩm. Cột `category_id` trong bảng sản phẩm là **cột mới của Tuần 14**, thay cho cột tên `category` của Tuần 13.
 
-> **Lưu ý:** chỉ chạy trên database học tập `dma_course`. Đoạn SQL đặt lại hai bảng demo `public.dml_products` và `public.product_categories`; mọi thay đổi đã lưu trong hai bảng này sẽ mất. Lưu bản sao trước nếu cần giữ dữ liệu. Không đụng tới `public.hw13_products` và không thêm `CASCADE`.
+> **Lưu ý:** chạy script trên database học tập `dma_course`. Script xóa và tạo lại hai bảng mẫu `public.dml_products` và `public.product_categories`. Sao lưu dữ liệu cần giữ trước khi chạy.
 
-Chạy toàn bộ đoạn dưới như một script. Nếu đã tạo `public.stock_receipts` ở [Bài 05](./05-homework-stock-receipts.md), **không reset khi vẫn cần giữ bài làm**: bảng đó tham chiếu sản phẩm. Nếu gặp lỗi, dừng và chạy `ROLLBACK;` nếu giao dịch còn mở; không xóa bảng phụ thuộc để ép chạy.
+Chạy toàn bộ đoạn SQL trong cùng một giao dịch. Nếu một bảng khác đang tham chiếu đến bảng sản phẩm, PostgreSQL sẽ từ chối thao tác xóa. Khi có lỗi, dừng và chạy `ROLLBACK;` nếu giao dịch vẫn mở.
 
 ```sql
 BEGIN;

@@ -1,5 +1,5 @@
 -- PostgreSQL. Chạy toàn bộ script trong database dma_course, user dma.
--- Chạy một lần trong database chưa có schema w14_shop. Không sửa bảng tuần 13.
+-- Chạy một lần trong database chưa có schema w14_shop.
 -- Các cột tiền đều dùng đơn vị nghìn đồng.
 BEGIN;
 

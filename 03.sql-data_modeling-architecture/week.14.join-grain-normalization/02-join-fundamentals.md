@@ -77,7 +77,7 @@ Kết quả còn **Áo (tồn 5)** và **Mũ (tồn 3)**. Mô tả *Quần áo v
 
 Cùng một điều kiện `ON`, các loại JOIN khác nhau ở câu hỏi: **nếu một dòng không tìm được dòng phù hợp ở bảng kia, có giữ nó không?** Trong các ví dụ dưới đây, `product_categories` là **bảng trái** (sau `FROM`) và `dml_products` là **bảng phải** (sau `JOIN`). Riêng `CROSS JOIN` ghép mọi cặp, nên không có điều kiện `ON`.
 
-**Cách đọc hình:** cả năm hình dùng cùng một bộ minh họa nhỏ gồm 2 danh mục và 3 sản phẩm. *Gia dụng* không có sản phẩm; *Đèn* chưa được phân loại (giá trị `category_id` là `NULL`), nên không có mã để ghép. Trong bốn sơ đồ Venn, vùng tô cho biết phía khớp hoặc không khớp nào được giữ, **không phải số dòng kết quả**. Ví dụ, mã `1` chỉ xuất hiện một lần trong vùng giao nhưng ghép thành hai dòng: Áo và Mũ. Hình `CROSS JOIN` dùng đường nối để biểu diễn từng cặp dòng. **Đèn chỉ có trong hình**, không được chèn vào database học tập. Các số dòng bên cạnh câu SQL dùng dữ liệu thật của Bài 01, gồm 3 danh mục và 5 sản phẩm.
+**Cách đọc hình:** cả năm hình dùng cùng một bộ minh họa nhỏ gồm 2 danh mục và 3 sản phẩm. *Gia dụng* không có sản phẩm; *Đèn* chưa được phân loại (giá trị `category_id` là `NULL`), nên không có mã để ghép. Trong bốn sơ đồ Venn, vùng tô cho biết phía khớp hoặc không khớp nào được giữ, **không phải số dòng kết quả**. Ví dụ, mã `1` chỉ xuất hiện một lần trong vùng giao nhưng ghép thành hai dòng: Áo và Mũ. Hình `CROSS JOIN` dùng đường nối để biểu diễn từng cặp dòng. Đèn là dòng minh họa trong sơ đồ. Các truy vấn SQL dùng bộ dữ liệu mẫu của Bài 01, gồm 3 danh mục và 5 sản phẩm, nên số dòng có thể khác sơ đồ.
 
 ### 3.1. `INNER JOIN` — chỉ giữ các cặp khớp (Core)
 
