@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 354" role="img" aria-labelledby="title desc" font-family="system-ui, 'Segoe UI', sans-serif">
+  <title id="title">Xóa sản phẩm cuối cùng làm mất thông tin danh mục</title>
+  <desc id="desc">Trước khi xóa, bảng có Áo thuộc Thời trang và Bút, sản phẩm cuối cùng của Văn phòng phẩm. Sau khi xóa dòng Bút, chỉ còn Áo. Bảng không còn dòng nào lưu Văn phòng phẩm và mô tả của danh mục đó.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#475569"/></marker></defs>
+  <rect x="1" y="1" width="958" height="352" rx="22" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="32" y="42" font-size="25" font-weight="700" fill="#0f172a">Xóa sản phẩm cuối cùng của một danh mục</text>
+  <text x="32" y="70" font-size="17" fill="#475569">Giả sử Bút là sản phẩm cuối cùng thuộc Văn phòng phẩm.</text>
+  <g font-size="18" font-weight="700" fill="#0f172a">
+    <text x="32" y="111">Trước khi xóa</text><text x="531" y="111">Sau khi xóa</text>
+  </g>
+  <rect x="32" y="124" width="396" height="140" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="531" y="124" width="397" height="140" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <path d="M44 124H416Q428 124 428 136V165H32V136Q32 124 44 124ZM543 124H916Q928 124 928 136V165H531V136Q531 124 543 124Z" fill="#1e293b"/>
+  <g fill="#fff" font-size="15" font-weight="650">
+    <text x="47" y="150">Sản phẩm</text><text x="142" y="150">Danh mục</text><text x="280" y="150">Mô tả</text>
+    <text x="546" y="150">Sản phẩm</text><text x="641" y="150">Danh mục</text><text x="779" y="150">Mô tả</text>
+  </g>
+  <g fill="#0f172a" font-size="16">
+    <text x="47" y="195">Áo</text><text x="142" y="195">Thời trang</text><text x="280" y="195">Quần áo</text>
+    <text x="546" y="195">Áo</text><text x="641" y="195">Thời trang</text><text x="779" y="195">Quần áo</text>
+  </g>
+  <path d="M43 216H417Q427 216 427 226V253Q427 263 417 263H43Q33 263 33 253V226Q33 216 43 216Z" fill="#fff1f2" stroke="#be123c"/>
+  <g fill="#881337" font-size="16" font-weight="650">
+    <text x="47" y="244">Bút</text><text x="142" y="244">Văn phòng phẩm</text><text x="280" y="235">Đồ dùng học tập</text><text x="280" y="254">và làm việc</text>
+  </g>
+  <path d="M446 238H510" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="532" y="216" width="395" height="47" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-dasharray="5 4"/>
+  <text x="546" y="245" fill="#334155" font-size="16">Dòng Bút không còn trong bảng</text>
+  <rect x="32" y="285" width="896" height="45" rx="10" fill="#fff1f2" stroke="#be123c"/>
+  <text x="49" y="313" fill="#881337" font-size="17" font-weight="650">Chỉ muốn xóa Bút, nhưng cũng mất nơi lưu danh mục Văn phòng phẩm và mô tả.</text>
+</svg>

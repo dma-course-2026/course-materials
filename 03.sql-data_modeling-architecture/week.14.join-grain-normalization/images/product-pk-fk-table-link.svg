@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 394" role="img" aria-labelledby="title desc" font-family="system-ui,'Segoe UI',sans-serif">
+  <title id="title">Nối cột tham chiếu của bảng sản phẩm đến khóa chính của bảng danh mục</title>
+  <desc id="desc">Hai bảng được vẽ dưới dạng danh sách cột. Mũi tên đi từ category_id (FK) trong dml_products sang category_id (PK) trong product_categories. product_id là khóa chính riêng của bảng sản phẩm.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0f766e"/></marker></defs>
+  <rect x="1" y="1" width="958" height="392" rx="22" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="32" y="42" fill="#0f172a" font-size="25" font-weight="700">Cột tham chiếu nối đến khóa chính nào?</text>
+  <text x="32" y="70" fill="#475569" font-size="17">Mũi tên chỉ từ cột tham chiếu sang cột được tham chiếu.</text>
+
+  <rect x="32" y="100" width="335" height="234" rx="12" fill="#fff" stroke="#94a3b8"/>
+  <rect x="593" y="100" width="335" height="154" rx="12" fill="#fff" stroke="#94a3b8"/>
+  <path d="M44 100H355Q367 100 367 112V144H32V112Q32 100 44 100ZM605 100H916Q928 100 928 112V144H593V112Q593 100 605 100Z" fill="#1e293b"/>
+  <g fill="#fff" font-size="18" font-weight="700">
+    <text x="49" y="128">dml_products</text><text x="610" y="128">product_categories</text>
+  </g>
+  <rect x="33" y="204" width="333" height="33" fill="#ccfbf1"/>
+  <rect x="594" y="144" width="333" height="38" fill="#dbeafe"/>
+  <path d="M33 174H366M33 204H366M33 237H366M33 268H366M33 299H366M594 182H927M594 215H927" stroke="#cbd5e1" fill="none"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="17" fill="#0f172a">
+    <text x="49" y="165">product_id</text><text x="49" y="195">product_name</text>
+    <text x="49" y="226" fill="#134e4a" font-weight="700">category_id</text>
+    <text x="49" y="258">unit_price</text><text x="49" y="289">stock_quantity</text><text x="49" y="321">note</text>
+    <text x="610" y="169" fill="#1e3a8a" font-weight="700">category_id</text>
+    <text x="610" y="206">category_name</text>
+    <text x="610" y="240">category_description</text>
+  </g>
+  <rect x="307" y="148" width="43" height="22" rx="6" fill="#dbeafe"/>
+  <rect x="244" y="209" width="106" height="23" rx="6" fill="#0f766e"/>
+  <rect x="867" y="151" width="43" height="23" rx="6" fill="#1e40af"/>
+  <text x="328" y="165" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">PK</text>
+  <text x="297" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">FK</text>
+  <text x="888" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">PK</text>
+  <circle cx="367" cy="221" r="4" fill="#0f766e"/>
+  <path d="M367 221H480V163H591" fill="none" stroke="#0f766e" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="480" y="248" text-anchor="middle" fill="#115e59" font-size="16" font-weight="650">tham chiếu</text>
+  <rect x="32" y="348" width="896" height="30" rx="8" fill="#f1f5f9"/>
+  <text x="47" y="369" fill="#334155" font-size="16">Ràng buộc FK: mã danh mục đã điền phải tồn tại ở bảng danh mục.</text>
+</svg>

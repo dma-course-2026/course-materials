@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" role="img" aria-labelledby="title desc" font-family="system-ui, 'Segoe UI', sans-serif">
+  <title id="title">Thêm danh mục Gia dụng khi chưa có sản phẩm</title>
+  <desc id="desc">Dòng Áo có đủ mã, tên, danh mục và mô tả. Dòng đề xuất cho Gia dụng chỉ có danh mục và mô tả, thiếu mã và tên sản phẩm nên không thể thêm vào bảng sản phẩm.</desc>
+  <rect x="1" y="1" width="958" height="342" rx="22" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="32" y="42" font-size="25" font-weight="700" fill="#0f172a">Thêm danh mục khi chưa có sản phẩm</text>
+  <text x="32" y="70" font-size="17" fill="#475569">Cửa hàng muốn lưu danh mục Gia dụng trước khi nhập hàng.</text>
+  <rect x="32" y="96" width="896" height="148" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <path d="M44 96H916Q928 96 928 108V138H32V108Q32 96 44 96Z" fill="#1e293b"/>
+  <rect x="33" y="191" width="331" height="52" rx="5" fill="#fff1f2" stroke="#be123c" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M32 138H928M32 190H928M177 138V244M365 138V244M594 138V244" fill="none" stroke="#cbd5e1"/>
+  <g fill="#fff" font-size="16" font-weight="650">
+    <text x="49" y="123">Mã sản phẩm</text><text x="194" y="123">Tên sản phẩm</text><text x="382" y="123">Danh mục</text><text x="611" y="123">Mô tả danh mục</text>
+  </g>
+  <g fill="#0f172a" font-size="18">
+    <text x="49" y="171">1</text><text x="194" y="171">Áo</text><text x="382" y="171">Thời trang</text><text x="611" y="171">Quần áo</text>
+    <text x="382" y="223">Gia dụng</text><text x="611" y="223">Đồ dùng trong nhà</text>
+  </g>
+  <g fill="#9f1239" font-size="17" font-weight="700">
+    <text x="49" y="223">Thiếu mã</text><text x="194" y="223">Thiếu tên</text>
+  </g>
+  <path d="M196 244V274" fill="none" stroke="#be123c" stroke-width="2"/>
+  <rect x="32" y="274" width="896" height="46" rx="10" fill="#fff1f2" stroke="#be123c"/>
+  <text x="49" y="303" fill="#881337" font-size="17" font-weight="650">Không thêm được dòng này: mã và tên sản phẩm đều bắt buộc.</text>
+</svg>

@@ -191,15 +191,18 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 
 ### Tuần 14 — JOIN, grain và chuẩn hóa dữ liệu
 
+[Học liệu Tuần 14](./03.sql-data_modeling-architecture/week.14.join-grain-normalization/README.md)
+
 **Nội dung bài học**
 
-- Tìm hiểu JOIN, data grain và rủi ro duplicate record khi kết hợp bảng.
-- Làm quen với data dependency và chuẩn hóa từ 1NF đến 3NF.
+- Nối bảng sản phẩm với danh mục bằng `INNER JOIN`, `LEFT JOIN` và `RIGHT JOIN`; xác định một dòng kết quả đại diện cho gì.
+- Bài về nhà: thêm bảng lần nhập hàng; ôn DDL, CRUD và truy vấn qua ba bảng.
+- Đọc thêm (Optional): theo dõi cùng một bộ dữ liệu qua 1NF, 2NF và 3NF. Stretch: fan-out khi JOIN nhiều nhánh.
 
 **Kết quả cần đạt sau buổi học**
 
-- JOIN các bảng đúng grain và kiểm tra được duplicate sau khi kết hợp.
-- Nhận diện vấn đề chuẩn hóa và đề xuất cách tách bảng cho case mẫu.
+- Viết điều kiện `ON`, chọn loại JOIN theo yêu cầu và giải thích các dòng có `NULL` hoặc có cùng danh mục.
+- Giải thích vì sao nên tách sản phẩm và danh mục thành hai bảng, thay vì lưu lặp mô tả danh mục.
 
 ### Tuần 15 — SQL phân tích và mô hình logic
 

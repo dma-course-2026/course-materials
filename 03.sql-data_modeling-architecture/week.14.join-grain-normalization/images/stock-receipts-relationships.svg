@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 360" role="img" aria-labelledby="title desc" font-family="system-ui,'Segoe UI',sans-serif">
+  <title id="title">Quan hệ ba bảng danh mục, sản phẩm và lần nhập hàng</title>
+  <desc id="desc">Hai mũi tên đi từ FK đến PK: stock_receipts.product_id tới dml_products.product_id; dml_products.category_id tới product_categories.category_id.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0f766e"/></marker>
+  </defs>
+  <rect x="1" y="1" width="1078" height="358" rx="18" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="30" y="41" fill="#0f172a" font-size="25" font-weight="700">Từ một lần nhập, tìm sản phẩm rồi tìm danh mục</text>
+  <text x="30" y="69" fill="#475569" font-size="17">Một danh mục có thể có nhiều sản phẩm; một sản phẩm có thể có nhiều lần nhập.</text>
+  <g stroke="#94a3b8" fill="#fff">
+    <rect x="30" y="103" width="270" height="183" rx="10"/>
+    <rect x="405" y="103" width="270" height="183" rx="10"/>
+    <rect x="780" y="103" width="270" height="183" rx="10"/>
+  </g>
+  <path d="M40 103h250q10 0 10 10v32H30v-32q0-10 10-10zm375 0h250q10 0 10 10v32H405v-32q0-10 10-10z" fill="#1e293b"/>
+  <path d="M790 103h250q10 0 10 10v32H780v-32q0-10 10-10z" fill="#115e59"/>
+  <g fill="#fff" font-size="18" font-weight="700">
+    <text x="46" y="130">product_categories</text>
+    <text x="421" y="130">dml_products</text>
+    <text x="796" y="130">stock_receipts</text>
+  </g>
+  <path d="M31 181H299V211H31ZM406 181H674V211H406ZM406 211H674V241H406ZM781 181H1049V211H781Z" fill="#ccfbf1"/>
+  <g fill="#475569" font-size="16">
+    <text x="46" y="169">Mỗi dòng: một danh mục</text>
+    <text x="421" y="169">Mỗi dòng: một sản phẩm</text>
+    <text x="796" y="169">Mỗi dòng: một lần nhập (mới)</text>
+  </g>
+  <g fill="#0f172a" font-family="ui-monospace,Consolas,monospace" font-size="16">
+    <text x="46" y="201">category_id (PK)</text>
+    <text x="46" y="231">category_name</text>
+    <text x="46" y="262">category_description</text>
+    <text x="421" y="201">product_id (PK)</text>
+    <text x="421" y="231">category_id (FK)</text>
+    <text x="421" y="262">product_name, …</text>
+    <text x="796" y="201">product_id (FK)</text>
+    <text x="796" y="231">receipt_id (PK)</text>
+    <text x="796" y="262">received_on, quantity</text>
+  </g>
+  <path d="M780 196H678" stroke="#0f766e" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M405 226H350V196H302" stroke="#0f766e" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M35 321h38" stroke="#0f766e" stroke-width="3"/>
+  <text x="83" y="326" fill="#334155" font-size="16">Mũi tên đi từ khóa ngoại (FK) đến khóa chính (PK)</text>
+</svg>
