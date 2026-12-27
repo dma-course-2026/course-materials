@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 328" role="img" aria-labelledby="title desc">
+  <title id="title">Sơ đồ ER: Danh mục và sản phẩm</title>
+  <desc id="desc">Khóa ngoại category_id của dml_products tham chiếu khóa chính category_id của product_categories. Một danh mục có thể có từ không đến nhiều sản phẩm. Một sản phẩm có thể chưa có danh mục hoặc thuộc một danh mục.</desc>
+  <rect x="10" y="10" width="820" height="308" rx="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="32" y="49" font-size="24" font-weight="700">Danh mục và sản phẩm</text>
+    <rect x="32" y="74" width="292" height="174" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect x="516" y="74" width="292" height="174" rx="12" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+    <rect x="43" y="85" width="270" height="41" rx="7" fill="#e0f2fe"/>
+    <rect x="527" y="85" width="270" height="41" rx="7" fill="#ecfdf5"/>
+    <g font-size="18" font-weight="700">
+      <text x="55" y="112">product_categories</text>
+      <text x="539" y="112">dml_products</text>
+    </g>
+    <g font-size="17">
+      <text x="55" y="171"><tspan font-weight="700">PK</tspan><tspan dx="12">category_id</tspan></text>
+      <text x="55" y="202">category_name</text>
+      <text x="539" y="141"><tspan font-weight="700">PK</tspan><tspan dx="12">product_id</tspan></text>
+      <text x="539" y="171"><tspan font-weight="700">FK</tspan><tspan dx="12">category_id</tspan></text>
+      <text x="539" y="202">product_name</text>
+    </g>
+    <path d="M324 165 H516" fill="none" stroke="#475569" stroke-width="2.5"/>
+    <g font-size="16" font-weight="700" text-anchor="middle">
+      <text x="352" y="151">0..1</text>
+      <text x="488" y="151">0..N</text>
+    </g>
+    <g font-size="16" fill="#334155">
+      <text x="32" y="276">Một danh mục: từ 0 đến nhiều sản phẩm.</text>
+      <text x="32" y="301">Một sản phẩm: chưa có danh mục hoặc thuộc một danh mục.</text>
+    </g>
+  </g>
+</svg>

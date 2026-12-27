@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 272" role="img" aria-labelledby="title desc">
+  <title id="title">Câu 4: Tìm danh mục chưa có sản phẩm</title>
+  <desc id="desc">LEFT JOIN trả sáu dòng. WHERE p.product_id IS NULL loại năm dòng có sản phẩm khớp và giữ một dòng Gia dụng, có cột sản phẩm bằng NULL.</desc>
+  <rect width="820" height="272" rx="20" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="39" font-size="22" font-weight="700">Từ 6 dòng sau LEFT JOIN đến 1 danh mục chưa có sản phẩm</text>
+    <g font-size="16" font-weight="700" fill="#475569">
+      <text x="24" y="78">Sau LEFT JOIN</text>
+      <text x="314" y="78">Điều kiện lọc</text>
+      <text x="601" y="78">Kết quả</text>
+    </g>
+    <rect x="24" y="93" width="247" height="58" rx="10" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="24" y="173" width="247" height="58" rx="10" fill="#fffbeb" stroke="#f59e0b"/>
+    <rect x="301" y="131" width="203" height="62" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+    <rect x="601" y="131" width="195" height="62" rx="10" fill="#ecfdf5" stroke="#34d399"/>
+    <path d="M271 122 H284 V150 H301 M271 202 H284 V174 H301 M504 162 H601" fill="none" stroke="#64748b" stroke-width="2"/>
+    <g font-size="16">
+      <text x="41" y="118" font-weight="700">5 dòng có sản phẩm khớp</text>
+      <text x="41" y="139" fill="#475569">p.product_id có giá trị</text>
+      <text x="41" y="198" font-weight="700">1 dòng không có sản phẩm</text>
+      <text x="41" y="219" fill="#475569">Gia dụng · p.product_id là NULL</text>
+      <text x="402" y="155" text-anchor="middle" font-weight="700" fill="#1e40af">WHERE</text>
+      <text x="402" y="178" text-anchor="middle" fill="#1e40af">p.product_id IS NULL</text>
+      <text x="552" y="151" text-anchor="middle" fill="#334155">Giữ</text>
+      <text x="618" y="157" font-weight="700" fill="#065f46">Gia dụng</text>
+      <text x="618" y="179" fill="#065f46">1 dòng</text>
+    </g>
+  </g>
+</svg>

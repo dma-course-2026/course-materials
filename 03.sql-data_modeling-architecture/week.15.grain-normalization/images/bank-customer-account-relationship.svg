@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 338" role="img" aria-labelledby="title desc">
+  <title id="title">Quan hệ giữa khách hàng, tài khoản và phát sinh</title>
+  <desc id="desc">Trong phạm vi một ngân hàng, một khách hàng có thể có từ không đến nhiều tài khoản; mỗi tài khoản thuộc đúng một khách hàng. Một tài khoản có thể có từ không đến nhiều phát sinh; mỗi phát sinh thuộc đúng một tài khoản.</desc>
+  <rect x="12" y="12" width="936" height="314" rx="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="36" y="54" font-size="24" font-weight="700">Trong phạm vi một ngân hàng</text>
+    <text x="36" y="80" font-size="17" fill="#475569">Ba thực thể, hai quan hệ một–nhiều</text>
+
+    <rect x="36" y="108" width="211" height="103" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <rect x="357" y="108" width="211" height="103" rx="14" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <rect x="678" y="108" width="246" height="103" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <g font-size="19" font-weight="700">
+      <text x="54" y="147">Khách hàng</text>
+      <text x="375" y="147">Tài khoản</text>
+      <text x="696" y="147">Phát sinh trên tài khoản</text>
+    </g>
+    <g font-size="16" fill="#334155">
+      <text x="54" y="177">Một dòng mỗi khách</text>
+      <text x="375" y="177">Một dòng mỗi tài khoản</text>
+      <text x="696" y="177">Một dòng mỗi phát sinh</text>
+    </g>
+
+    <path d="M247 159 H357 M568 159 H678" fill="none" stroke="#475569" stroke-width="2.5"/>
+    <g font-size="15" font-weight="700" text-anchor="middle">
+      <text x="302" y="143">sở hữu</text>
+      <text x="623" y="143">ghi nhận</text>
+      <text x="263" y="183">1</text>
+      <text x="331" y="183">0..N</text>
+      <text x="584" y="183">1</text>
+      <text x="652" y="183">0..N</text>
+    </g>
+
+    <g font-size="16" fill="#334155">
+      <text x="36" y="253">Một khách có thể có từ 0 đến nhiều tài khoản; mỗi tài khoản thuộc đúng một khách.</text>
+      <text x="36" y="282">Một tài khoản có thể có từ 0 đến nhiều phát sinh; mỗi phát sinh thuộc đúng một tài khoản.</text>
+    </g>
+  </g>
+</svg>

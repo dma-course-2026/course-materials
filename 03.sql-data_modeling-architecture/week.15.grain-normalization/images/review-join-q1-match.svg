@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 254" role="img" aria-labelledby="title desc">
+  <title id="title">Câu 1: Ghép Bút với danh mục Văn phòng phẩm</title>
+  <desc id="desc">Sản phẩm Bút có product_id bằng 3 nhưng category_id bằng 2. Điều kiện ON so khớp hai category_id bằng 2, trả về cặp Bút và Văn phòng phẩm.</desc>
+  <rect width="820" height="254" rx="20" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="38" font-size="22" font-weight="700">Nối theo mã danh mục, không theo mã sản phẩm</text>
+    <g stroke-width="1.5">
+      <rect x="24" y="62" width="277" height="109" rx="12" fill="#fff" stroke="#94a3b8"/>
+      <rect x="519" y="62" width="277" height="109" rx="12" fill="#fff" stroke="#94a3b8"/>
+      <rect x="24" y="190" width="772" height="42" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+    </g>
+    <g font-size="16" font-weight="700" fill="#475569">
+      <text x="43" y="89">Sản phẩm</text>
+      <text x="538" y="89">Danh mục</text>
+    </g>
+    <g font-size="18">
+      <text x="43" y="119">Bút · product_id = 3</text>
+      <text x="538" y="119">Văn phòng phẩm</text>
+    </g>
+    <g font-size="17" font-weight="700" fill="#1e40af">
+      <text x="43" y="148">category_id = 2 (FK)</text>
+      <text x="538" y="148">category_id = 2 (PK)</text>
+      <text x="410" y="125" text-anchor="middle">2 khớp với 2</text>
+      <path d="M301 142 H519" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    </g>
+    <text x="43" y="217" font-size="17" font-weight="700" fill="#065f46">Một dòng kết quả: Bút — Văn phòng phẩm</text>
+  </g>
+</svg>

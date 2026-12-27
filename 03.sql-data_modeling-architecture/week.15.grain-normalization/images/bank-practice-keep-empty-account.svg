@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 265" role="img" aria-labelledby="title desc">
+  <title id="title">LEFT JOIN giữ A102 dù không có lần rút khớp</title>
+  <desc id="desc">Điều kiện ON chỉ ghép các lần rút tiền. INNER JOIN trả lần rút số 2 của A101. LEFT JOIN còn giữ dòng A102 với entry_no và amount là NULL. A102 đã có lần nộp nhưng không có lần rút trong mẫu.</desc>
+  <rect width="820" height="265" rx="18" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="37" font-size="22" font-weight="700">Chỉ ghép lần rút, vẫn giữ mọi tài khoản</text>
+    <rect x="24" y="58" width="374" height="160" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="422" y="58" width="374" height="160" rx="12" fill="#ecfdf5" stroke="#34d399"/>
+    <g font-size="18" font-weight="700">
+      <text x="43" y="88">INNER JOIN · 1 dòng</text>
+      <text x="441" y="88">LEFT JOIN · 2 dòng</text>
+    </g>
+    <g font-size="16" fill="#334155">
+      <text x="43" y="121">A101 · Số 2 · Rút 120.000 đ</text>
+      <text x="43" y="156">Bỏ A102 vì không có lần rút khớp.</text>
+      <text x="441" y="121">A101 · Số 2 · Rút 120.000 đ</text>
+    </g>
+    <rect x="441" y="140" width="336" height="57" rx="8" fill="#fff" stroke="#34d399" stroke-dasharray="5 3"/>
+    <text x="455" y="162" font-size="16" font-weight="700" fill="#065f46">+ Dòng giữ tài khoản A102</text>
+    <text x="455" y="184" font-size="15" fill="#334155">entry_no và amount đều là NULL</text>
+    <text x="24" y="245" font-size="16" font-weight="700">A102 có lần nộp, nhưng lần nộp không khớp điều kiện chỉ ghép lần rút.</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 314" role="img" aria-labelledby="title desc">
+  <title id="title">Mô hình logic dữ liệu phát sinh tài khoản</title>
+  <desc id="desc">Customers dùng customer_id làm khóa chính. Accounts dùng account_id làm khóa chính và customer_id làm khóa ngoại. Account entries dùng cặp account_id, entry_no làm khóa chính; account_id đồng thời là khóa ngoại.</desc>
+  <rect width="940" height="314" rx="22" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="26" y="45" font-size="24" font-weight="700">Ba bảng: grain, khóa và quan hệ</text>
+    <g stroke="#94a3b8">
+      <rect x="26" y="78" width="210" height="208" rx="12" fill="#fff"/>
+      <rect x="338" y="78" width="212" height="208" rx="12" fill="#fff"/>
+      <rect x="652" y="78" width="262" height="208" rx="12" fill="#fff"/>
+    </g>
+    <g font-size="17" font-weight="700" fill="#1e40af">
+      <text x="44" y="108">customers</text>
+      <text x="356" y="108">accounts</text>
+      <text x="670" y="108">account_entries</text>
+    </g>
+    <g font-size="15" fill="#475569">
+      <text x="44" y="134">Một dòng mỗi khách</text>
+      <text x="356" y="134">Một dòng mỗi tài khoản</text>
+      <text x="670" y="134">Một dòng mỗi phát sinh</text>
+    </g>
+    <g stroke="#64748b" stroke-width="2.5"><path d="M236 166 H338"/><path d="M550 166 H652"/></g>
+    <g font-size="15" font-weight="700" text-anchor="middle">
+      <text x="287" y="156">1 → 0..N</text><text x="601" y="156">1 → 0..N</text>
+    </g>
+    <g font-size="15">
+      <text x="44" y="166">PK · customer_id</text>
+      <text x="44" y="191">customer_name</text>
+      <text x="356" y="166">PK · account_id</text>
+      <text x="356" y="191">FK · customer_id</text>
+      <text x="670" y="166">PK · (account_id, entry_no)</text>
+      <text x="670" y="191">FK · account_id</text>
+      <text x="670" y="216">entry_date · entry_type · amount</text>
+    </g>
+  </g>
+</svg>

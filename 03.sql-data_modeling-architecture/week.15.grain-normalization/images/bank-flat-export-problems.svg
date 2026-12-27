@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 324" role="img" aria-labelledby="title desc">
+  <title id="title">Ba câu hỏi khi dùng bản xuất Excel để lưu dữ liệu</title>
+  <desc id="desc">Tài khoản A101 đã có hai nhóm cột phát sinh, nên cần quyết định cách ghi lần thứ ba. Tên An xuất hiện trên cả A101 và A102, nên sửa một dòng có thể bỏ sót dòng kia. Tài khoản mới A103 chưa phát sinh nhưng vẫn cần được lưu.</desc>
+  <rect width="960" height="324" rx="20" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="39" font-size="23" font-weight="700">Bảng Excel đọc được — nhưng cập nhật thế nào?</text>
+    <text x="24" y="65" font-size="16" fill="#475569">Ba việc phát sinh khi dùng bản xuất để lưu dữ liệu lâu dài.</text>
+
+    <g fill="#fff" stroke="#cbd5e1" stroke-width="1.5">
+      <rect x="24" y="85" width="288" height="218" rx="12"/>
+      <rect x="336" y="85" width="288" height="218" rx="12"/>
+      <rect x="648" y="85" width="288" height="218" rx="12"/>
+    </g>
+    <g font-size="18" font-weight="700">
+      <text x="41" y="116">A101 có lần phát sinh mới</text>
+      <text x="353" y="116">An đổi tên</text>
+      <text x="665" y="116">An mở thêm tài khoản</text>
+    </g>
+    <g font-size="15" fill="#475569">
+      <text x="41" y="142">Hai nhóm cột hiện có:</text>
+      <text x="353" y="142">Tên hiện tại xuất hiện ở hai dòng:</text>
+      <text x="665" y="142">Tài khoản mới vẫn cần được lưu:</text>
+    </g>
+
+    <g font-size="15">
+      <rect x="41" y="157" width="115" height="36" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+      <rect x="175" y="157" width="119" height="36" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+      <rect x="41" y="203" width="253" height="37" rx="8" fill="#fffbeb" stroke="#b45309" stroke-dasharray="5 4"/>
+      <text x="55" y="180">Phát sinh 1</text>
+      <text x="189" y="180">Phát sinh 2</text>
+      <text x="55" y="227" fill="#92400e">Phát sinh 3 đặt ở đâu?</text>
+
+      <rect x="353" y="157" width="253" height="36" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+      <rect x="353" y="203" width="253" height="37" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+      <text x="367" y="180">A101 · <tspan font-weight="700">An</tspan></text>
+      <text x="367" y="227">A102 · <tspan font-weight="700">An</tspan></text>
+
+      <rect x="665" y="157" width="253" height="36" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+      <rect x="665" y="203" width="253" height="37" rx="8" fill="#fff" stroke="#64748b" stroke-dasharray="5 4"/>
+      <text x="679" y="180">A103 · Chủ tài khoản: An</text>
+      <text x="679" y="227" fill="#475569">Chưa có phát sinh</text>
+    </g>
+    <g font-size="16" font-weight="700">
+      <text x="41" y="271">Thêm cột hay thêm dòng?</text>
+      <text x="353" y="271">Sửa tên ở một hay hai nơi?</text>
+      <text x="665" y="271">Lưu tài khoản ở đâu?</text>
+    </g>
+  </g>
+</svg>
