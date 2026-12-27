@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+  <title id="title">Từ bảng Excel phẳng đến mô hình ngân hàng ba bảng</title>
+  <desc id="desc">Ban đầu có một bảng Excel, một dòng mỗi tài khoản và các nhóm cột phát sinh. 1NF vẫn có một bảng nhưng chuyển thành một dòng mỗi phát sinh. 2NF tách thành accounts và account_entries để lưu tài khoản độc lập. 3NF thêm customers để chỉ lưu tên khách một lần.</desc>
+  <rect width="1000" height="350" rx="20" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="39" font-size="23" font-weight="700">Cùng dữ liệu, từ một bảng phẳng đến ba bảng</text>
+    <text x="24" y="65" font-size="16" fill="#475569">1NF đổi cách xếp dòng. 2NF và 3NF đổi nơi lưu thông tin.</text>
+
+    <g fill="#fff" stroke="#cbd5e1" stroke-width="1.5">
+      <rect x="24" y="85" width="220" height="240" rx="13"/>
+      <rect x="268" y="85" width="220" height="240" rx="13"/>
+      <rect x="512" y="85" width="220" height="240" rx="13"/>
+      <rect x="756" y="85" width="220" height="240" rx="13"/>
+    </g>
+    <g fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M249 158 H263 M258 153 L263 158 L258 163"/>
+      <path d="M493 158 H507 M502 153 L507 158 L502 163"/>
+      <path d="M737 158 H751 M746 153 L751 158 L746 163"/>
+    </g>
+    <g font-size="18" font-weight="700" fill="#1e40af">
+      <text x="41" y="117">Ban đầu · 1 bảng</text>
+      <text x="285" y="117">1NF · 1 bảng</text>
+      <text x="529" y="117">2NF · 2 bảng</text>
+      <text x="773" y="117">3NF · 3 bảng</text>
+    </g>
+
+    <rect x="41" y="137" width="186" height="46" rx="8" fill="#fffbeb" stroke="#fbbf24"/>
+    <rect x="285" y="137" width="186" height="46" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+    <g fill="#ecfdf5" stroke="#6ee7b7">
+      <rect x="529" y="137" width="186" height="30" rx="7"/>
+      <rect x="529" y="175" width="186" height="30" rx="7"/>
+      <rect x="773" y="175" width="186" height="30" rx="7"/>
+      <rect x="773" y="213" width="186" height="30" rx="7"/>
+    </g>
+    <rect x="773" y="137" width="186" height="30" rx="7" fill="#f5f3ff" stroke="#c4b5fd"/>
+    <g font-size="16" font-weight="650">
+      <text x="53" y="166">Bản xuất Excel</text>
+      <text x="297" y="156" font-size="15">Một phát sinh</text>
+      <text x="297" y="174" font-size="15">trên mỗi dòng</text>
+      <text x="541" y="158">accounts</text>
+      <text x="541" y="196">account_entries</text>
+      <text x="785" y="158">customers</text>
+      <text x="785" y="196">accounts</text>
+      <text x="785" y="234">account_entries</text>
+    </g>
+    <g stroke="#e2e8f0"><path d="M41 258 H227 M285 258 H471 M529 258 H715 M773 258 H959"/></g>
+    <g font-size="16" fill="#334155">
+      <text x="41" y="284"><tspan x="41">Phát sinh xếp ngang</tspan><tspan x="41" dy="22">thành các nhóm cột.</tspan></text>
+      <text x="285" y="284"><tspan x="285">Phát sinh mới:</tspan><tspan x="285" dy="22">thêm dòng, không thêm cột.</tspan></text>
+      <text x="529" y="284"><tspan x="529">Lưu được tài khoản</tspan><tspan x="529" dy="22">chưa có phát sinh.</tspan></text>
+      <text x="773" y="284"><tspan x="773">Tên khách chỉ lưu</tspan><tspan x="773" dy="22">và cập nhật ở một nơi.</tspan></text>
+    </g>
+  </g>
+</svg>

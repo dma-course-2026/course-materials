@@ -204,17 +204,21 @@ Lộ trình được tổ chức theo từng giai đoạn. Mỗi tuần gồm **
 - Viết điều kiện `ON`, chọn loại JOIN theo yêu cầu và giải thích các dòng có `NULL` hoặc có cùng danh mục.
 - Giải thích vì sao nên tách sản phẩm và danh mục thành hai bảng, thay vì lưu lặp mô tả danh mục.
 
-### Tuần 15 — SQL phân tích và mô hình logic
+### Tuần 15 — Grain, chuẩn hóa dữ liệu và mô hình logic
+
+[Học liệu Tuần 15: Grain và chuẩn hóa dữ liệu ngân hàng](./03.sql-data_modeling-architecture/week.15.grain-normalization/README.md)
 
 **Nội dung bài học**
 
-- Sử dụng window functions cho ranking, cumulative calculation và cohort analysis.
-- Chuyển business requirement thành entity, attribute và relationship.
+- Xác định grain của bảng và kết quả JOIN qua dữ liệu ngân hàng giả lập.
+- Chuẩn hóa từ 1NF đến 3NF; chuyển yêu cầu nghiệp vụ thành thực thể, thuộc tính và quan hệ.
 
 **Kết quả cần đạt sau buổi học**
 
-- Viết được query phân tích có sử dụng window function cho case mẫu.
-- Phác thảo được logical model và giải thích các relationship theo business requirement.
+- Nêu được một dòng đại diện cho gì trong bảng và kết quả JOIN.
+- Phác thảo mô hình logic có PK/FK và giải thích vì sao mỗi thuộc tính nằm ở bảng tương ứng.
+
+**Chủ đề tiếp nối:** SQL phân tích với window functions cho ranking, cumulative calculation và cohort analysis.
 
 ### Tuần 16 — Data modeling: conceptual, logical, physical & dimensional
 

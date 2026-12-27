@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 349" role="img" aria-labelledby="title desc">
+  <title id="title">2NF: tách thông tin tài khoản khỏi từng phát sinh</title>
+  <desc id="desc">Trước 2NF, hai phát sinh của A101 đều lưu chủ tài khoản C01, An. Sau khi tách, bảng accounts giữ A101, C01, An một lần; account_entries vẫn giữ hai phát sinh với mã tài khoản A101 và số phát sinh tương ứng.</desc>
+  <rect width="960" height="349" rx="19" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="38" font-size="23" font-weight="700">2NF · Chủ tài khoản không đổi theo số phát sinh</text>
+    <rect x="24" y="60" width="411" height="260" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="525" y="60" width="411" height="260" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <g font-size="17" font-weight="700">
+      <text x="42" y="90" fill="#92400e">Trước · Một bảng sau 1NF</text>
+      <text x="543" y="90" fill="#065f46">Sau · Hai bảng, hai mức chi tiết</text>
+    </g>
+    <g font-size="15">
+      <rect x="42" y="109" width="375" height="42" rx="8" fill="#eff6ff"/>
+      <rect x="42" y="160" width="375" height="42" rx="8" fill="#eff6ff"/>
+      <rect x="284" y="109" width="133" height="42" rx="8" fill="#fffbeb" stroke="#fbbf24"/>
+      <rect x="284" y="160" width="133" height="42" rx="8" fill="#fffbeb" stroke="#fbbf24"/>
+      <text x="55" y="135">A101 · Số 1 · Nộp 500.000 đ</text><text x="297" y="135" font-weight="700">C01 · An</text>
+      <text x="55" y="186">A101 · Số 2 · Rút 120.000 đ</text><text x="297" y="186" font-weight="700">C01 · An</text>
+      <text x="42" y="234" fill="#92400e">Hai phát sinh khác nhau, cùng một chủ.</text>
+      <text x="42" y="260" fill="#475569">Chỉ A101 đã đủ để biết ai là chủ.</text>
+    </g>
+    <g font-size="16">
+      <rect x="543" y="107" width="375" height="66" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+      <text x="557" y="131" font-weight="700">accounts · một dòng mỗi tài khoản</text>
+      <text x="557" y="154">A101 · C01 · An</text>
+      <rect x="543" y="188" width="375" height="106" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="557" y="214" font-weight="700">account_entries · một dòng mỗi phát sinh</text>
+      <text x="557" y="240">A101 · Số 1 · Nộp 500.000 đ</text>
+      <text x="557" y="265">A101 · Số 2 · Rút 120.000 đ</text>
+    </g>
+    <path d="M453 174 H507 M498 165 L507 174 L498 183" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

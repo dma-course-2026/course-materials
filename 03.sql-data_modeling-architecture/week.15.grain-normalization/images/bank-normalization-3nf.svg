@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 349" role="img" aria-labelledby="title desc">
+  <title id="title">3NF: lưu tên khách một lần trong bảng khách hàng</title>
+  <desc id="desc">Trước 3NF, bảng accounts ghi cả A101, C01, An và A102, C01, An. Sau 3NF, accounts chỉ giữ hai mã tài khoản và mã khách C01. Bảng customers có một dòng C01, An. Nếu đổi tên khách, chỉ sửa dòng trong customers.</desc>
+  <rect width="960" height="349" rx="19" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="38" font-size="23" font-weight="700">3NF · Tên khách thuộc về khách hàng</text>
+    <rect x="24" y="60" width="411" height="260" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <rect x="525" y="60" width="411" height="260" rx="12" fill="#fff" stroke="#cbd5e1"/>
+    <g font-size="17" font-weight="700">
+      <text x="42" y="90" fill="#92400e">Trước · Tên lặp theo tài khoản</text>
+      <text x="543" y="90" fill="#065f46">Sau · Tên lưu theo khách hàng</text>
+    </g>
+    <g font-size="16">
+      <text x="42" y="120" font-weight="700">accounts</text>
+      <rect x="42" y="132" width="375" height="42" rx="8" fill="#eff6ff"/>
+      <rect x="42" y="184" width="375" height="42" rx="8" fill="#eff6ff"/>
+      <rect x="285" y="132" width="132" height="42" rx="8" fill="#fffbeb" stroke="#fbbf24"/>
+      <rect x="285" y="184" width="132" height="42" rx="8" fill="#fffbeb" stroke="#fbbf24"/>
+      <text x="55" y="158">A101 · C01</text><text x="298" y="158" font-weight="700">An</text>
+      <text x="55" y="210">A102 · C01</text><text x="298" y="210" font-weight="700">An</text>
+      <text x="42" y="263" fill="#92400e">Đổi tên: phải tìm cả hai dòng để sửa.</text>
+    </g>
+    <g font-size="16">
+      <rect x="543" y="107" width="375" height="92" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="557" y="131" font-weight="700">accounts · giữ mã khách</text>
+      <text x="557" y="156">A101 · C01</text>
+      <text x="557" y="180">A102 · C01</text>
+      <rect x="543" y="213" width="375" height="79" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+      <text x="557" y="238" font-weight="700">customers · nơi lưu tên khách</text>
+      <text x="557" y="267">C01 · An</text>
+      <text x="675" y="267" fill="#065f46">Đổi tên: sửa đúng dòng này.</text>
+    </g>
+    <path d="M453 174 H507 M498 165 L507 174 L498 183" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 242" role="img" aria-labelledby="title desc">
+  <title id="title">Đếm tài khoản từ danh sách tài khoản</title>
+  <desc id="desc">Bảng accounts có hai dòng A101 và A102, tương ứng hai tài khoản. Báo cáo phát sinh có ba dòng A101/1, A101/2 và A102/1; đó là ba phát sinh, không phải ba tài khoản.</desc>
+  <rect width="820" height="242" rx="18" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="37" font-size="22" font-weight="700">Cần đếm tài khoản, không đếm phát sinh</text>
+    <rect x="24" y="57" width="374" height="160" rx="12" fill="#ecfdf5" stroke="#34d399"/>
+    <rect x="422" y="57" width="374" height="160" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+    <g font-size="18" font-weight="700">
+      <text x="43" y="88">Danh sách tài khoản</text>
+      <text x="441" y="88">Lịch sử phát sinh</text>
+    </g>
+    <g font-size="17" fill="#334155">
+      <text x="43" y="123">A101</text><text x="43" y="150">A102</text>
+      <text x="441" y="123">A101/1 · A101/2 · A102/1</text>
+      <text x="441" y="150">A101 lặp vì có hai phát sinh.</text>
+    </g>
+    <text x="43" y="188" font-size="18" font-weight="700" fill="#065f46">2 dòng = 2 tài khoản</text>
+    <text x="441" y="188" font-size="18" font-weight="700" fill="#1e40af">3 dòng = 3 phát sinh</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 302" role="img" aria-labelledby="title desc">
+  <title id="title">Câu 2: LEFT JOIN giữ danh mục Gia dụng</title>
+  <desc id="desc">Thời trang khớp Áo, Túi và Mũ; Văn phòng phẩm khớp Bút và Sổ. Gia dụng không khớp sản phẩm nào nhưng vẫn tạo một dòng với product_name là NULL. Có tổng cộng sáu dòng.</desc>
+  <rect width="820" height="302" rx="20" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <text x="24" y="38" font-size="22" font-weight="700">LEFT JOIN: giữ cả danh mục không có sản phẩm</text>
+    <g font-size="16" font-weight="700" fill="#475569">
+      <text x="24" y="70">Danh mục bên trái</text>
+      <text x="305" y="70">Các dòng kết quả theo danh mục</text>
+    </g>
+    <rect x="24" y="84" width="772" height="48" rx="9" fill="#eff6ff" stroke="#bfdbfe"/>
+    <rect x="24" y="147" width="772" height="48" rx="9" fill="#eff6ff" stroke="#bfdbfe"/>
+    <rect x="24" y="210" width="772" height="48" rx="9" fill="#fffbeb" stroke="#f59e0b" stroke-dasharray="5 4"/>
+    <g font-size="17">
+      <text x="42" y="114" font-weight="700">Thời trang</text>
+      <text x="42" y="177" font-weight="700">Văn phòng phẩm</text>
+      <text x="42" y="240" font-weight="700">Gia dụng</text>
+      <text x="305" y="114">Áo · Túi · Mũ</text>
+      <text x="305" y="177">Bút · Sổ</text>
+      <text x="305" y="240">NULL (không có sản phẩm khớp)</text>
+      <text x="777" y="114" text-anchor="end" font-weight="700">3 dòng</text>
+      <text x="777" y="177" text-anchor="end" font-weight="700">2 dòng</text>
+      <text x="777" y="240" text-anchor="end" font-weight="700">1 dòng</text>
+    </g>
+    <text x="777" y="284" text-anchor="end" font-size="18" font-weight="700">Tổng cộng: 6 dòng</text>
+  </g>
+</svg>
