@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 626" role="img" aria-labelledby="title desc">
+  <title id="title">Mô hình đăng ký dịch vụ sau 3NF</title>
+  <desc id="desc">Một chi nhánh có thể tiếp nhận nhiều phiếu. Mỗi phiếu gồm ít nhất một dòng đăng ký. Mỗi dòng tham chiếu đúng một phiếu và một dịch vụ. Khóa ghép của request_services gồm request_id và service_code.</desc>
+  <rect width="1000" height="626" rx="18" fill="#f3f6fa"/>
+  <g font-family="system-ui, sans-serif" fill="#122940" font-size="18">
+    <text x="28" y="40" font-size="25" font-weight="700">Sau 3NF · Mô hình đăng ký dịch vụ ngân hàng</text>
+    <g stroke="#41576c" stroke-width="2.5" fill="none">
+      <path d="M378 211 H594 M780 288 V369 M378 509 H594"/>
+    </g>
+    <g fill="#41576c" font-size="16" font-weight="600">
+      <text x="391" y="201">1</text><text x="580" y="201" text-anchor="end">0..N</text>
+      <text x="486" y="237" text-anchor="middle">tiếp nhận</text>
+      <text x="766" y="310" text-anchor="end">1</text><text x="766" y="360" text-anchor="end">1..N</text>
+      <text x="797" y="335">gồm</text>
+      <text x="391" y="499">1</text><text x="580" y="499" text-anchor="end">0..N</text>
+      <text x="486" y="535" text-anchor="middle">có mặt trong</text>
+    </g>
+    <g fill="#fff" stroke="#b9cbd9">
+      <rect x="28" y="97" width="350" height="172" rx="12"/>
+      <rect x="594" y="68" width="378" height="220" rx="12"/>
+      <rect x="28" y="395" width="350" height="172" rx="12"/>
+      <rect x="594" y="369" width="378" height="218" rx="12"/>
+    </g>
+    <g font-size="21" font-weight="700">
+      <text x="48" y="129" fill="#1e5196">branches</text>
+      <text x="614" y="100" fill="#1e5196">service_requests</text>
+      <text x="48" y="427" fill="#944411">bank_services</text>
+      <text x="614" y="401" fill="#086556">request_services</text>
+    </g>
+    <g fill="#41576c" font-size="16">
+      <text x="48" y="155">Một chi nhánh</text>
+      <text x="614" y="126">Một phiếu đăng ký</text>
+      <text x="48" y="453">Một dịch vụ trong danh mục</text>
+      <text x="614" y="427">Một dịch vụ trên một phiếu</text>
+    </g>
+    <g fill="#e7f0ff">
+      <rect x="40" y="185" width="326" height="37" rx="6"/>
+      <rect x="606" y="143" width="354" height="37" rx="6"/>
+      <rect x="606" y="192" width="354" height="37" rx="6"/>
+      <rect x="606" y="446" width="354" height="37" rx="6"/>
+    </g>
+    <g fill="#fff0db">
+      <rect x="40" y="483" width="326" height="37" rx="6"/>
+      <rect x="606" y="490" width="354" height="37" rx="6"/>
+    </g>
+    <g font-size="16" font-weight="700" fill="#1e5196">
+      <text x="50" y="210">PK</text><text x="618" y="168">PK</text><text x="618" y="217">FK</text>
+      <text x="618" y="471">PK, FK</text>
+      <text x="50" y="508" fill="#944411">PK</text><text x="618" y="515" fill="#944411">PK, FK</text>
+    </g>
+    <g font-family="Consolas, monospace" font-size="18">
+      <text x="109" y="210">branch_id</text><text x="109" y="249">branch_name</text>
+      <text x="701" y="168">request_id</text><text x="701" y="217">branch_id</text><text x="701" y="262">request_date</text>
+      <text x="109" y="508">service_code</text><text x="109" y="547">service_name</text>
+      <text x="701" y="471">request_id</text><text x="701" y="515">service_code</text><text x="701" y="560">activation_status</text>
+    </g>
+    <path d="M914 458 h12 v58 h-12 M926 487 h13" fill="none" stroke="#086556" stroke-width="2.5"/>
+    <text x="28" y="611" font-size="16" fill="#41576c">PK: khóa chính · FK: khóa ngoại · Hai cột đánh dấu PK trong request_services tạo thành một khóa ghép.</text>
+  </g>
+</svg>

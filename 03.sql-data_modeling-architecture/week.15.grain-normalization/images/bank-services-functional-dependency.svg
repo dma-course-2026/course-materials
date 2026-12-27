@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-labelledby="title desc">
+  <title id="title">Phụ thuộc hàm: khi X giống nhau, Y có bắt buộc giống nhau?</title>
+  <desc id="desc">Hai phiếu R101 và R102 cùng thuộc chi nhánh B01 nên phải ghi cùng tên hiện tại là Trung tâm. Hai phiếu cùng đăng ký SMS nhưng một phiếu đã bật, một phiếu đang chờ. Đây là phản ví dụ cho phụ thuộc từ mã dịch vụ đến trạng thái.</desc>
+  <rect width="1000" height="400" rx="18" fill="#f3f6fa"/>
+  <g font-family="system-ui, sans-serif" fill="#122940" font-size="17">
+    <text x="24" y="39" font-size="24" font-weight="700">Khi hai dòng có cùng X, chúng có bắt buộc cùng Y không?</text>
+    <g fill="#fff" stroke="#b9cbd9">
+      <rect x="22" y="62" width="468" height="315" rx="13"/>
+      <rect x="510" y="62" width="468" height="315" rx="13"/>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="42" y="98" fill="#086556">X → Y · Có phụ thuộc hàm</text>
+      <text x="530" y="98" fill="#944411">X ↛ Y · Không có phụ thuộc hàm</text>
+    </g>
+    <g fill="#41576c" font-size="16" font-weight="600">
+      <text x="43" y="144">Phiếu</text><text x="123" y="144">X · Mã chi nhánh</text><text x="287" y="144">Y · Tên chi nhánh</text>
+      <text x="531" y="144">Phiếu</text><text x="611" y="144">X · Mã dịch vụ</text><text x="775" y="144">Y · Trạng thái</text>
+    </g>
+    <g fill="#e7f0ff">
+      <rect x="119" y="160" width="143" height="100" rx="8"/>
+      <rect x="607" y="160" width="143" height="100" rx="8"/>
+    </g>
+    <rect x="282" y="160" width="187" height="100" rx="8" fill="#e1f6ef"/>
+    <rect x="770" y="160" width="187" height="100" rx="8" fill="#fff0db"/>
+    <g fill="#41576c">
+      <text x="43" y="191">R101</text><text x="43" y="241">R102</text>
+      <text x="531" y="191">R101</text><text x="531" y="241">R102</text>
+    </g>
+    <g font-weight="650" text-anchor="middle">
+      <g fill="#1e5196">
+        <text x="190" y="191">B01</text><text x="190" y="241">B01</text>
+        <text x="678" y="191">SMS</text><text x="678" y="241">SMS</text>
+        <text x="190" y="216" font-size="20">=</text><text x="678" y="216" font-size="20">=</text>
+        <text x="190" y="290">Cùng X</text><text x="678" y="290">Cùng X</text>
+      </g>
+      <g fill="#086556">
+        <text x="376" y="191">Trung tâm</text><text x="376" y="241">Trung tâm</text>
+        <text x="376" y="216" font-size="20">=</text><text x="376" y="290">Phải cùng Y</text>
+      </g>
+      <g fill="#944411">
+        <text x="864" y="191">Đã bật</text><text x="864" y="241">Chờ xử lý</text>
+        <text x="864" y="216" font-size="20">≠</text><text x="864" y="290">Khác Y</text>
+      </g>
+    </g>
+    <path d="M43 309 H469 M531 309 H957" stroke="#cbd5e1"/>
+    <g font-size="16">
+      <text x="43" y="336">Theo quy tắc nghiệp vụ, mỗi mã chi nhánh</text>
+      <text x="43" y="358">chỉ có một tên hiện tại.</text>
+      <text x="531" y="336">Chỉ một cặp dòng cùng X nhưng khác Y</text>
+      <text x="531" y="358">đã đủ bác bỏ X → Y.</text>
+    </g>
+  </g>
+</svg>

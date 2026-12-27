@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 534" role="img" aria-labelledby="title desc">
+  <title id="title">Chưa chuẩn hóa (UNF) · Một dòng cho mỗi phiếu</title>
+  <desc id="desc">Bảng service_registrations lưu mã phiếu, ngày lập, mã và tên chi nhánh. Ô services chứa một danh sách. Trên phiếu R101, nhóm mã dịch vụ, tên dịch vụ và trạng thái xuất hiện hai lần: SMS đã bật và STMT chờ xử lý.</desc>
+  <rect width="1000" height="534" rx="18" fill="#f3f6fa"/>
+  <g font-family="system-ui, sans-serif" fill="#122940" font-size="18">
+    <text x="28" y="40" font-size="25" font-weight="700">Chưa chuẩn hóa (UNF) · Một dòng cho mỗi phiếu</text>
+    <rect x="28" y="63" width="944" height="444" rx="13" stroke="#b9cbd9" fill="#fff"/>
+    <text x="51" y="99" font-size="22" font-weight="700">service_registrations</text>
+    <text x="470" y="99" font-size="18" font-weight="600" fill="#41576c">Ví dụ: phiếu R101</text>
+    <rect x="47" y="119" width="906" height="76" rx="8" fill="#e7f0ff"/>
+    <rect x="47" y="203" width="906" height="76" rx="8" fill="#fff0db"/>
+    <g font-size="16" font-weight="700">
+      <text x="65" y="163" fill="#1e5196">PHIẾU</text>
+      <text x="65" y="247" fill="#944411">CHI NHÁNH</text>
+    </g>
+    <g font-family="Consolas, monospace" font-size="19">
+      <text x="211" y="149">request_id</text>
+      <text x="211" y="181">request_date</text>
+      <text x="211" y="233">branch_id</text>
+      <text x="211" y="265">branch_name</text>
+    </g>
+    <text x="470" y="149" font-weight="700">R101</text>
+    <text x="537" y="149" fill="#1e5196" font-size="16">Mã nhận diện phiếu</text>
+    <text x="470" y="181">05/01/2026</text>
+    <text x="470" y="233">B01</text>
+    <text x="470" y="265">Trung tâm</text>
+    <rect x="47" y="292" width="906" height="197" rx="10" fill="#fff8f7" stroke="#b33132" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="65" y="323" font-size="16" font-weight="700" fill="#a5272b">NHÓM LẶP</text>
+    <text x="211" y="323" font-family="Consolas, monospace" font-size="19">services</text>
+    <text x="470" y="323" fill="#a5272b" font-weight="600">Một ô chứa hai mục đăng ký</text>
+    <g fill="#e1f6ef" stroke="#98cec0">
+      <rect x="65" y="341" width="423" height="131" rx="8"/>
+      <rect x="511" y="341" width="423" height="131" rx="8"/>
+    </g>
+    <g fill="#086556" font-weight="700" font-size="16">
+      <text x="82" y="366">DỊCH VỤ 1</text>
+      <text x="528" y="366">DỊCH VỤ 2</text>
+    </g>
+    <g fill="#41576c" font-family="Consolas, monospace" font-size="16">
+      <text x="82" y="395">service_code</text>
+      <text x="82" y="425">service_name</text>
+      <text x="82" y="455">activation_status</text>
+      <text x="528" y="395">service_code</text>
+      <text x="528" y="425">service_name</text>
+      <text x="528" y="455">activation_status</text>
+    </g>
+    <g font-size="17" font-weight="600">
+      <text x="261" y="395">SMS</text>
+      <text x="261" y="425">Báo biến động số dư</text>
+      <text x="261" y="455">Đã bật</text>
+      <text x="707" y="395">STMT</text>
+      <text x="707" y="425">Sao kê điện tử</text>
+      <text x="707" y="455">Chờ xử lý</text>
+    </g>
+  </g>
+</svg>
