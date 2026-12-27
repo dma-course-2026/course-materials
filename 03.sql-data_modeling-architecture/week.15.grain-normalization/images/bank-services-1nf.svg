@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">1NF · Từ một ô chứa danh sách đến từng dòng đăng ký</title>
+<desc id="desc">Trong phiếu R101, SMS và STMT cùng nằm trong một ô. Sau khi tách, mỗi dịch vụ có một dòng và trạng thái riêng. Hình chỉ hiển thị các cột cần so sánh.</desc>
+<g font-family="system-ui, sans-serif">
+<rect x="0" y="0" width="1000" height="340" rx="18" fill="#f3f6fa" stroke="none"/>
+<text x="23" y="37" font-size="24" font-weight="700" fill="#122940">1NF · Từ một ô chứa danh sách đến từng dòng đăng ký</text>
+<rect x="20" y="58" width="427" height="262" rx="13" fill="#ffffff" stroke="#ccd9e4"/>
+<text x="38" y="91" font-size="18" font-weight="700" fill="#944411">TRƯỚC  ·  Hai mục trong một ô</text>
+<rect x="510" y="58" width="470" height="262" rx="13" fill="#ffffff" stroke="#ccd9e4"/>
+<text x="528" y="91" font-size="18" font-weight="700" fill="#086556">SAU  ·  Một dòng cho mỗi dịch vụ</text>
+<text x="39" y="135" font-size="16" font-weight="650" fill="#41576c">Phiếu</text>
+<text x="134" y="135" font-size="16" font-weight="650" fill="#41576c">Dịch vụ và trạng thái</text>
+<rect x="37" y="151" width="390" height="101" rx="8" fill="#fff0db" stroke="none"/>
+<text x="49" y="207" font-size="17" font-weight="700" fill="#944411">R101</text>
+<path d="M115 151 V252" fill="none" stroke="#deb885" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="133" y="188" font-size="17" font-weight="400" fill="#944411">SMS: Đã bật;</text>
+<text x="133" y="224" font-size="17" font-weight="400" fill="#944411">STMT: Chờ xử lý</text>
+<path d="M364 182 h24 v40 h-24" fill="none" stroke="#944411" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M456 202 h44 m-7 -6 l7 6 -7 6" fill="none" stroke="#41576c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="542" y="135" font-size="16" font-weight="650" fill="#41576c">Phiếu</text>
+<text x="653" y="135" font-size="16" font-weight="650" fill="#41576c">Mã dịch vụ</text>
+<text x="784" y="135" font-size="16" font-weight="650" fill="#41576c">Trạng thái</text>
+<rect x="528" y="151" width="430" height="47" rx="9" fill="#e1f6ef" stroke="none"/>
+<text x="542" y="181" font-size="16" font-weight="600" fill="#086556">R101</text>
+<text x="653" y="181" font-size="16" font-weight="600" fill="#086556">SMS</text>
+<text x="784" y="181" font-size="16" font-weight="600" fill="#086556">Đã bật</text>
+<rect x="528" y="205" width="430" height="47" rx="9" fill="#e1f6ef" stroke="none"/>
+<text x="542" y="235" font-size="16" font-weight="600" fill="#086556">R101</text>
+<text x="653" y="235" font-size="16" font-weight="600" fill="#086556">STMT</text>
+<text x="784" y="235" font-size="16" font-weight="600" fill="#086556">Chờ xử lý</text>
+<text x="39" y="294" font-size="17" font-weight="400" fill="#41576c">Lọc “Chờ xử lý” vẫn lấy cả ô.</text>
+<text x="528" y="294" font-size="17" font-weight="650" fill="#086556">Lọc “Chờ xử lý” chỉ lấy dòng STMT.</text>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 304" role="img" aria-labelledby="title desc">
+  <title id="title">Ba thay đổi cần xử lý trên cùng bảng Excel</title>
+  <desc id="desc">Đổi tên khách C01, mở chi nhánh B03 chưa có khách, đóng tài khoản A103 nhưng giữ hồ sơ C02. Mỗi tình huống bắt đầu từ năm dòng ban đầu.</desc>
+  <rect width="960" height="304" rx="16" fill="#f3f6fa"/>
+  <g font-family="system-ui, sans-serif" fill="#122940" text-anchor="middle">
+    <rect x="283" y="16" width="394" height="50" rx="10" fill="#183b64"/>
+    <text x="480" y="48" font-size="20" fill="#fff" font-weight="700">Bảng Excel ban đầu · 5 dòng</text>
+    <path d="M480 66V115 M164 115V89H796V115 M157 108L164 115L171 108 M473 108L480 115L487 108 M789 108L796 115L803 108" fill="none" stroke="#51667e" stroke-linejoin="round" stroke-width="2.5"/>
+    <g fill="#fff" stroke="#c5d3e1">
+      <rect x="16" y="122" width="296" height="164" rx="12"/>
+      <rect x="332" y="122" width="296" height="164" rx="12"/>
+      <rect x="648" y="122" width="296" height="164" rx="12"/>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="164" y="155" fill="#1e5196">Sửa · C01</text>
+      <text x="480" y="155" fill="#086556">Thêm · B03</text>
+      <text x="796" y="155" fill="#944411">Xóa · A103</text>
+    </g>
+    <g font-size="17">
+      <text x="164" y="191">An đổi tên.</text>
+      <text x="480" y="191">Chi nhánh mới mở.</text>
+      <text x="796" y="191">Bình đóng tài khoản.</text>
+    </g>
+    <path d="M36 209H292 M352 209H608 M668 209H924" stroke="#d2dce6"/>
+    <g font-size="17" font-weight="600">
+      <text x="164" y="239">Cần sửa tên ở</text><text x="164" y="263">những dòng nào?</text>
+      <text x="480" y="239">Lưu ở đâu khi chưa</text><text x="480" y="263">có khách hàng?</text>
+      <text x="796" y="239">Hồ sơ C02 có còn</text><text x="796" y="263">sau khi xóa dòng?</text>
+    </g>
+  </g>
+</svg>
